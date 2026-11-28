@@ -7,22 +7,6 @@ import Heading from '@/components/Heading/Heading';
 import Spacer from '@/components/Spacer/Spacer';
 import MailForm from '@/components/MailForm/MailForm';
 
-const PAGE_CONTENT = {
-  hero: {
-    heading: 'お問い合わせ',
-    subHeading: (
-      <>
-        サービスに関するお問い合わせは、お電話またはメールフォームで承っております。
-        <br />
-        お悩みやご相談は、いつでもお気軽にお問い合わせください。
-      </>
-    ),
-  },
-  mailForm: {
-    heading: 'メールフォーム',
-  },
-};
-
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = 'お問い合わせ';
   const description =
@@ -52,14 +36,20 @@ export default function Contact() {
   return (
     <>
       <Hero
-        heading={PAGE_CONTENT.hero.heading}
-        subHeading={PAGE_CONTENT.hero.subHeading}
+        heading="お問い合わせ"
+        subHeading={
+          <>
+            サービスに関するお問い合わせは、お電話またはメールフォームで承っております。
+            <br />
+            お悩みやご相談は、いつでもお気軽にお問い合わせください。
+          </>
+        }
         page="contact"
       />
 
       <Section>
         <Container>
-          <Heading>{PAGE_CONTENT.mailForm.heading}</Heading>
+          <Heading>メールフォーム</Heading>
           <Spacer size="sm" />
           <MailForm />
         </Container>

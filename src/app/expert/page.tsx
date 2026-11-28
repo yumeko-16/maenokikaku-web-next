@@ -8,16 +8,6 @@ import Spacer from '@/components/Spacer/Spacer';
 import Tab from '@/components/Tab/Tab';
 import ContactCta from '@/components/ContactCta/ContactCta';
 
-const PAGE_CONTENT = {
-  hero: {
-    heading: '青藍システム496',
-    subHeading: '寺院エキスパートと高い互換性を持つ寺院管理ソフト',
-  },
-  tab: {
-    heading: '機能',
-  },
-};
-
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = '青藍システム496';
   const description =
@@ -47,14 +37,14 @@ export default function Expert() {
   return (
     <>
       <Hero
-        heading={PAGE_CONTENT.hero.heading}
-        subHeading={PAGE_CONTENT.hero.subHeading}
+        heading="青藍システム496"
+        subHeading="寺院エキスパートと高い互換性を持つ寺院管理ソフト"
         page="expert"
       />
 
       <Section>
         <Container>
-          <Heading>{PAGE_CONTENT.tab.heading}</Heading>
+          <Heading>機能</Heading>
           <Spacer size="sm" />
           <Tab />
         </Container>
