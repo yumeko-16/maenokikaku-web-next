@@ -1,6 +1,6 @@
 @use '@/styles/mixin';
 
-.links {
+.wrapper {
   @include mixin.sideBySide;
 
   flex-wrap: wrap;
