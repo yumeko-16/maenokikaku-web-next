@@ -20,60 +20,24 @@ import Service from '@/components/Service/Service';
 import Flow from '@/components/Flow/Flow';
 import ContactCta from '@/components/ContactCta/ContactCta';
 
-const PAGE_CONTENT = {
-  hero: {
-    heading: (
-      <>
-        寺院管理の課題を、
-        <br />
-        前野企画が解決します。
-      </>
-    ),
-    subHeading: (
-      <>
-        Solving temple management
-        <br />
-        with sincere support.
-      </>
-    ),
-  },
-  introduction: {
-    heading: (
-      <>
-        ご寺院さまの運営を、
-        <wbr />
-        仕組みで支える。
-      </>
-    ),
-  },
-  problem: {
-    heading: (
-      <>
-        寺院管理で、
-        <br />
-        こんな課題に
-        <br />
-        直面していませんか？
-      </>
-    ),
-  },
-  seiran496: {
-    heading: '青藍システム496',
-  },
-  service: {
-    heading: '当社サービスのご案内',
-  },
-  flow: {
-    heading: 'お取引のステップ',
-  },
-};
-
 export default function Home() {
   return (
     <>
       <Hero
-        heading={PAGE_CONTENT.hero.heading}
-        subHeading={PAGE_CONTENT.hero.subHeading}
+        heading={
+          <>
+            寺院管理の課題を、
+            <br />
+            前野企画が解決します。
+          </>
+        }
+        subHeading={
+          <>
+            Solving temple management
+            <br />
+            with sincere support.
+          </>
+        }
         page="home"
         hasEnglish
       />
@@ -82,7 +46,11 @@ export default function Home() {
         <Container>
           <SplitColumns>
             <SplitColumnsFirst>
-              <Heading>{PAGE_CONTENT.introduction.heading}</Heading>
+              <Heading>
+                ご寺院さまの運営を、
+                <wbr />
+                仕組みで支える。
+              </Heading>
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
@@ -101,7 +69,13 @@ export default function Home() {
         <Container>
           <SplitColumns>
             <SplitColumnsFirst>
-              <Heading>{PAGE_CONTENT.problem.heading}</Heading>
+              <Heading>
+                寺院管理で、
+                <br />
+                こんな課題に
+                <br />
+                直面していませんか？
+              </Heading>
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
@@ -127,7 +101,7 @@ export default function Home() {
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
-              <Heading>{PAGE_CONTENT.seiran496.heading}</Heading>
+              <Heading>青藍システム496</Heading>
               <Spacer size="sm" />
 
               <Lead>
@@ -150,7 +124,7 @@ export default function Home() {
         <Container>
           <SplitColumns>
             <SplitColumnsFirst>
-              <Heading>{PAGE_CONTENT.service.heading}</Heading>
+              <Heading>当社サービスのご案内</Heading>
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
@@ -171,7 +145,7 @@ export default function Home() {
 
       <Section variant="accent">
         <Container>
-          <Heading variant="white">{PAGE_CONTENT.flow.heading}</Heading>
+          <Heading variant="white">お取引のステップ</Heading>
           <Spacer size="sm" />
 
           <Lead>

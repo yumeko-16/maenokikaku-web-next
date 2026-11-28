@@ -15,28 +15,6 @@ import CompanyProfile from '@/components/CompanyProfile/CompanyProfile';
 import Access from '@/components/Access/Access';
 import ContactCta from '@/components/ContactCta/ContactCta';
 
-const PAGE_CONTENT = {
-  hero: {
-    heading: '会社情報',
-    subHeading: (
-      <>
-        ご寺院さまの運営を幅広く支えるため、
-        <wbr />
-        業務に寄り添ったサービスとサポートを提供しています。
-      </>
-    ),
-  },
-  ceoMessage: {
-    heading: '代表メッセージ',
-  },
-  companyProfile: {
-    heading: '会社概要',
-  },
-  access: {
-    heading: 'アクセス',
-  },
-};
-
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = '会社情報';
   const description =
@@ -66,8 +44,14 @@ export default function About() {
   return (
     <>
       <Hero
-        heading={PAGE_CONTENT.hero.heading}
-        subHeading={PAGE_CONTENT.hero.subHeading}
+        heading="会社情報"
+        subHeading={
+          <>
+            ご寺院さまの運営を幅広く支えるため、
+            <wbr />
+            業務に寄り添ったサービスとサポートを提供しています。
+          </>
+        }
         page="about"
       />
 
@@ -75,7 +59,7 @@ export default function About() {
         <Container>
           <SplitColumns>
             <SplitColumnsFirst>
-              <Heading>{PAGE_CONTENT.ceoMessage.heading}</Heading>
+              <Heading>代表メッセージ</Heading>
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
@@ -87,7 +71,7 @@ export default function About() {
 
       <Section>
         <Container>
-          <Heading>{PAGE_CONTENT.companyProfile.heading}</Heading>
+          <Heading>会社概要</Heading>
           <Spacer size="sm" />
           <CompanyProfile />
         </Container>
@@ -95,7 +79,7 @@ export default function About() {
 
       <Section>
         <Container>
-          <Heading>{PAGE_CONTENT.access.heading}</Heading>
+          <Heading>アクセス</Heading>
           <Spacer size="sm" />
           <Access />
         </Container>
