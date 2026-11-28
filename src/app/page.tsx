@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import Image from 'next/image';
 import Hero from '@/components/Hero/Hero';
 import Section from '@/components/Section/Section';
@@ -11,6 +10,7 @@ import {
 import Heading from '@/components/Heading/Heading';
 import Lead from '@/components/Lead/Lead';
 import Spacer from '@/components/Spacer/Spacer';
+import LinksContainer from '@/components/LinksContainer/LinksContainer';
 import ArrowLink from '@/components/ArrowLink/ArrowLink';
 import Introduction from '@/components/Introduction/Introduction';
 import Problem from '@/components/Problem/Problem';
@@ -19,7 +19,6 @@ import Marquee from '@/components/Marquee/Marquee';
 import Service from '@/components/Service/Service';
 import Flow from '@/components/Flow/Flow';
 import ContactCta from '@/components/ContactCta/ContactCta';
-import styles from './page.module.scss';
 
 const PAGE_CONTENT = {
   hero: {
@@ -89,10 +88,10 @@ export default function Home() {
             <SplitColumnsSecond>
               <Introduction />
               <Spacer size="sm" />
-              <div className={styles.links}>
+              <LinksContainer>
                 <ArrowLink href="/expert/" text="青藍システム496を見る" />
                 <ArrowLink href="/about/" text="会社情報" />
-              </div>
+              </LinksContainer>
             </SplitColumnsSecond>
           </SplitColumns>
         </Container>
@@ -139,9 +138,7 @@ export default function Home() {
               <Seiran496Points />
               <Spacer size="sm" />
 
-              <Link className={styles.link} href="/expert/">
-                もっと詳しく
-              </Link>
+              <ArrowLink href="/expert/" text="もっと詳しく" />
             </SplitColumnsSecond>
           </SplitColumns>
         </Container>
