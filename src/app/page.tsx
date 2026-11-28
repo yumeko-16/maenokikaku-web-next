@@ -103,15 +103,12 @@ export default function Home() {
             <SplitColumnsSecond>
               <Heading>青藍システム496</Heading>
               <Spacer size="sm" />
-
               <Lead>
                 <p>お悩みは、すべて「青藍システム496」で解決できます。</p>
               </Lead>
-
               <Spacer size="sm" />
               <Seiran496Points />
               <Spacer size="sm" />
-
               <ArrowLink href="/expert/" text="もっと詳しく" />
             </SplitColumnsSecond>
           </SplitColumns>
@@ -147,11 +144,9 @@ export default function Home() {
         <Container>
           <Heading variant="white">お取引のステップ</Heading>
           <Spacer size="sm" />
-
           <Lead>
             <p>お問い合わせからご契約まで、丁寧にご案内いたします。</p>
           </Lead>
-
           <Spacer size="sm" />
           <Flow />
         </Container>
