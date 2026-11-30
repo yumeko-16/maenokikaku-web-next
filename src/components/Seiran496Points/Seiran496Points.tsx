@@ -1,6 +1,6 @@
 import styles from './Seiran496Points.module.scss';
 
-export default function Seiran496Points() {
+export function Seiran496Points() {
   return (
     <ul className={styles.points}>
       {POINTS.map((point) => (

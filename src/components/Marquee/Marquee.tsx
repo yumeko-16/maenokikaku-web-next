@@ -1,6 +1,6 @@
 import styles from './Marquee.module.scss';
 
-export default function Marquee() {
+export function Marquee() {
   return (
     <div className={styles.wrapper} aria-hidden="true">
       <div className={styles.track}>

@@ -1,6 +1,6 @@
 import styles from './Points.module.scss';
 
-export default function Points() {
+export function Points() {
   return (
     <ul className={styles.points}>
       {POINTS.map((point) => (

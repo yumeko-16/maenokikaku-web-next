@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import { NAVIGATION } from '@/constants/navigation';
-import Container from '@/components/Container/Container';
-import Logo from '@/components/Logo/Logo';
-import Copyright from '@/components/Copyright/Copyright';
+import { Container } from '@/components/Container/Container';
+import { Logo } from '@/components/Logo/Logo';
+import { Copyright } from '@/components/Copyright/Copyright';
 import styles from './Footer.module.scss';
 
-export default function Footer() {
+export function Footer() {
   return (
     <footer className={styles.footer}>
       <Container>

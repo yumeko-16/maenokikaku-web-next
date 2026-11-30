@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import styles from './Tab.module.scss';
 
-export default function Tab() {
+export function Tab() {
   const [tabIsActive, setTabIsActive] = useState(TABS[0].id);
 
   return (

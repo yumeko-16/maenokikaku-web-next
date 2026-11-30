@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { NAVIGATION } from '@/constants/navigation';
 import styles from './Nav.module.scss';
 
-export default function Nav() {
+export function Nav() {
   const [navIsOpen, setNavIsOpen] = useState(false);
 
   const toggleNav = () => {

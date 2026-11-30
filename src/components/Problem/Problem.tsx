@@ -1,6 +1,6 @@
 import styles from './Problem.module.scss';
 
-export default function Problem() {
+export function Problem() {
   return (
     <ul className={styles.cards}>
       {PROBLEMS.map((problem) => (

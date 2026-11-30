@@ -1,6 +1,6 @@
 import styles from './Flow.module.scss';
 
-export default function Flow() {
+export function Flow() {
   return (
     <ol className={styles.steps}>
       {FLOW_STEPS.map((step, index) => (

@@ -5,6 +5,6 @@ type Props = {
   children: ReactNode;
 };
 
-export default function Lead({ children }: Props) {
+export function Lead({ children }: Props) {
   return <div className={styles.wrapper}>{children}</div>;
 }

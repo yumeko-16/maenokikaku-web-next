@@ -5,6 +5,6 @@ type Props = {
   children: ReactNode;
 };
 
-export default function PostBody({ children }: Props) {
+export function PostBody({ children }: Props) {
   return <div className={styles.stack}>{children}</div>;
 }

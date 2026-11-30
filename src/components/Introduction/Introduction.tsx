@@ -1,7 +1,7 @@
-import PostBody from '@/components/PostBody/PostBody';
+import { PostBody } from '@/components/PostBody/PostBody';
 import styles from './Introduction.module.scss';
 
-export default function Introduction() {
+export function Introduction() {
   return (
     <PostBody>
       <p className={styles.default}>

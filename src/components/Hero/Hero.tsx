@@ -1,7 +1,7 @@
 'use client';
 
 import type { ReactNode } from 'react';
-import Container from '@/components/Container/Container';
+import { Container } from '@/components/Container/Container';
 import styles from './Hero.module.scss';
 
 type Props = {
@@ -11,12 +11,7 @@ type Props = {
   hasEnglish?: boolean;
 };
 
-export default function Hero({
-  heading,
-  subHeading,
-  page,
-  hasEnglish = false,
-}: Props) {
+export function Hero({ heading, subHeading, page, hasEnglish = false }: Props) {
   return (
     <section className={styles.wrapper}>
       <Container large>

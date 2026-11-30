@@ -5,6 +5,6 @@ type Props = {
   children: ReactNode;
 };
 
-export default function LinksContainer({ children }: Props) {
+export function LinksContainer({ children }: Props) {
   return <div className={styles.wrapper}>{children}</div>;
 }

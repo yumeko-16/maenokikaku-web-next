@@ -3,7 +3,7 @@
 import { FormEvent, useState, useEffect } from 'react';
 import styles from './MailForm.module.scss';
 
-export default function MailForm() {
+export function MailForm() {
   const [sendStatus, setSendStatus] = useState<
     'idle' | 'sending' | 'success' | 'error'
   >('idle');
