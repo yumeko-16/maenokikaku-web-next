@@ -6,7 +6,7 @@ type Props = {
   text: string;
 };
 
-export default function ArrowLink({ href, text }: Props) {
+export function ArrowLink({ href, text }: Props) {
   return (
     <Link className={styles.link} href={href}>
       {text}

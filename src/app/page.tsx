@@ -1,24 +1,24 @@
 import Image from 'next/image';
-import Hero from '@/components/Hero/Hero';
-import Section from '@/components/Section/Section';
-import Container from '@/components/Container/Container';
+import { Hero } from '@/components/Hero/Hero';
+import { Section } from '@/components/Section/Section';
+import { Container } from '@/components/Container/Container';
 import {
   SplitColumns,
   SplitColumnsFirst,
   SplitColumnsSecond,
 } from '@/components/SplitColumns/SplitColumns';
-import Heading from '@/components/Heading/Heading';
-import Lead from '@/components/Lead/Lead';
-import Spacer from '@/components/Spacer/Spacer';
-import LinksContainer from '@/components/LinksContainer/LinksContainer';
-import ArrowLink from '@/components/ArrowLink/ArrowLink';
-import Introduction from '@/components/Introduction/Introduction';
-import Problem from '@/components/Problem/Problem';
-import Seiran496Points from '@/components/Seiran496Points/Seiran496Points';
-import Marquee from '@/components/Marquee/Marquee';
-import Service from '@/components/Service/Service';
-import Flow from '@/components/Flow/Flow';
-import ContactCta from '@/components/ContactCta/ContactCta';
+import { Heading } from '@/components/Heading/Heading';
+import { Lead } from '@/components/Lead/Lead';
+import { Spacer } from '@/components/Spacer/Spacer';
+import { LinksContainer } from '@/components/LinksContainer/LinksContainer';
+import { ArrowLink } from '@/components/ArrowLink/ArrowLink';
+import { Introduction } from '@/components/Introduction/Introduction';
+import { Problem } from '@/components/Problem/Problem';
+import { Seiran496Points } from '@/components/Seiran496Points/Seiran496Points';
+import { Marquee } from '@/components/Marquee/Marquee';
+import { Service } from '@/components/Service/Service';
+import { Flow } from '@/components/Flow/Flow';
+import { ContactCta } from '@/components/ContactCta/ContactCta';
 
 export default function Home() {
   return (

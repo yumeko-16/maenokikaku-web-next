@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import styles from './Service.module.scss';
 
-export default function Service() {
+export function Service() {
   return (
     <div className={styles.cards}>
       {SERVICES.map((service) => {

@@ -1,6 +1,6 @@
-import PostBody from '@/components/PostBody/PostBody';
+import { PostBody } from '@/components/PostBody/PostBody';
 
-export default function CEOMessage() {
+export function CEOMessage() {
   return (
     <PostBody>
       <p>

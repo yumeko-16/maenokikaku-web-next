@@ -6,7 +6,7 @@ type Props = {
   children: ReactNode;
 };
 
-export default function Heading({ variant, children }: Props) {
+export function Heading({ variant, children }: Props) {
   return (
     <h2 className={styles.heading} data-variant={variant}>
       {children}

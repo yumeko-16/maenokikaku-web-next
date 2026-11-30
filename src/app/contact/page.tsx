@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 import { siteMeta } from '@/constants/siteMeta';
-import Hero from '@/components/Hero/Hero';
-import Section from '@/components/Section/Section';
-import Container from '@/components/Container/Container';
-import Heading from '@/components/Heading/Heading';
-import Spacer from '@/components/Spacer/Spacer';
-import MailForm from '@/components/MailForm/MailForm';
+import { Hero } from '@/components/Hero/Hero';
+import { Section } from '@/components/Section/Section';
+import { Container } from '@/components/Container/Container';
+import { Heading } from '@/components/Heading/Heading';
+import { Spacer } from '@/components/Spacer/Spacer';
+import { MailForm } from '@/components/MailForm/MailForm';
 
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = 'お問い合わせ';

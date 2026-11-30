@@ -6,7 +6,7 @@ type Props = {
   children: ReactNode;
 };
 
-export default function Section({ variant, children }: Props) {
+export function Section({ variant, children }: Props) {
   return (
     <section className={styles.wrapper} data-variant={variant}>
       {children}

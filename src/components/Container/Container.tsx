@@ -6,7 +6,7 @@ type Props = {
   children: ReactNode;
 };
 
-export default function Container({ large = false, children }: Props) {
+export function Container({ large = false, children }: Props) {
   return (
     <div className={large ? styles.large : styles.default}>{children}</div>
   );

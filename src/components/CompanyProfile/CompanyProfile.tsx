@@ -1,6 +1,6 @@
 import styles from './CompanyProfile.module.scss';
 
-export default function CompanyProfile() {
+export function CompanyProfile() {
   return (
     <dl className={styles.definitionlist}>
       {COMPANY_PROFILE.map((item) => (

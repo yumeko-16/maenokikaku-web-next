@@ -1,9 +1,9 @@
 import Link from 'next/link';
-import Spacer from '@/components/Spacer/Spacer';
-import Lead from '@/components/Lead/Lead';
+import { Spacer } from '@/components/Spacer/Spacer';
+import { Lead } from '@/components/Lead/Lead';
 import styles from './ContactCta.module.scss';
 
-export default function ContactCta() {
+export function ContactCta() {
   return (
     <div className={styles.frame}>
       <div>

@@ -1,6 +1,6 @@
 import styles from './Access.module.scss';
 
-export default function Access() {
+export function Access() {
   return (
     <iframe
       className={styles.map}

@@ -1,19 +1,19 @@
 import type { Metadata } from 'next';
 import { siteMeta } from '@/constants/siteMeta';
-import Hero from '@/components/Hero/Hero';
-import Section from '@/components/Section/Section';
-import Container from '@/components/Container/Container';
+import { Hero } from '@/components/Hero/Hero';
+import { Section } from '@/components/Section/Section';
+import { Container } from '@/components/Container/Container';
 import {
   SplitColumns,
   SplitColumnsFirst,
   SplitColumnsSecond,
 } from '@/components/SplitColumns/SplitColumns';
-import Heading from '@/components/Heading/Heading';
-import Spacer from '@/components/Spacer/Spacer';
-import CEOMessage from '@/components/CEOMessage/CEOMessage';
-import CompanyProfile from '@/components/CompanyProfile/CompanyProfile';
-import Access from '@/components/Access/Access';
-import ContactCta from '@/components/ContactCta/ContactCta';
+import { Heading } from '@/components/Heading/Heading';
+import { Spacer } from '@/components/Spacer/Spacer';
+import { CEOMessage } from '@/components/CEOMessage/CEOMessage';
+import { CompanyProfile } from '@/components/CompanyProfile/CompanyProfile';
+import { Access } from '@/components/Access/Access';
+import { ContactCta } from '@/components/ContactCta/ContactCta';
 
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = '会社情報';
