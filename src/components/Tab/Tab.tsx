@@ -4,6 +4,58 @@ import { useState } from 'react';
 import Image from 'next/image';
 import styles from './Tab.module.scss';
 
+export default function Tab() {
+  const [tabIsActive, setTabIsActive] = useState(TABS[0].id);
+
+  return (
+    <div className={styles.wrapper}>
+      <ul className={styles.tabs} data-tabs>
+        {TABS.map((tab) => (
+          <li
+            key={tab.id}
+            className={styles.tab}
+            data-tab={tab.id}
+            data-active={tabIsActive === tab.id ? 'true' : 'false'}
+            onClick={() => setTabIsActive(tab.id)}
+            role="button"
+            tabIndex={0}
+          >
+            {tab.name}
+          </li>
+        ))}
+      </ul>
+
+      {TABS.map((tab) => (
+        <div
+          key={tab.id}
+          className={styles.panel}
+          data-panel={tab.id}
+          data-active={tabIsActive === tab.id ? 'true' : 'false'}
+        >
+          <div className={styles.contents}>
+            {tab.panels.map((panel, index) => (
+              <figure key={index} className={styles.image}>
+                <Image
+                  src={panel.image.url}
+                  alt={panel.image.alt}
+                  width={panel.image.width}
+                  height={panel.image.height}
+                />
+
+                <figcaption>
+                  {panel.caption.map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 const TABS = [
   {
     id: '01',
@@ -249,55 +301,3 @@ const TABS = [
     ],
   },
 ];
-
-export default function Tab() {
-  const [tabIsActive, setTabIsActive] = useState(TABS[0].id);
-
-  return (
-    <div className={styles.wrapper}>
-      <ul className={styles.tabs} data-tabs>
-        {TABS.map((tab) => (
-          <li
-            key={tab.id}
-            className={styles.tab}
-            data-tab={tab.id}
-            data-active={tabIsActive === tab.id ? 'true' : 'false'}
-            onClick={() => setTabIsActive(tab.id)}
-            role="button"
-            tabIndex={0}
-          >
-            {tab.name}
-          </li>
-        ))}
-      </ul>
-
-      {TABS.map((tab) => (
-        <div
-          key={tab.id}
-          className={styles.panel}
-          data-panel={tab.id}
-          data-active={tabIsActive === tab.id ? 'true' : 'false'}
-        >
-          <div className={styles.contents}>
-            {tab.panels.map((panel, index) => (
-              <figure key={index} className={styles.image}>
-                <Image
-                  src={panel.image.url}
-                  alt={panel.image.alt}
-                  width={panel.image.width}
-                  height={panel.image.height}
-                />
-
-                <figcaption>
-                  {panel.caption.map((paragraph, index) => (
-                    <p key={index}>{paragraph}</p>
-                  ))}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      ))}
-    </div>
-  );
-}

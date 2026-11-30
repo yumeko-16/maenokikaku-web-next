@@ -1,5 +1,24 @@
 import styles from './CompanyProfile.module.scss';
 
+export default function CompanyProfile() {
+  return (
+    <dl className={styles.definitionlist}>
+      {COMPANY_PROFILE.map((item) => (
+        <div key={item.term} className={styles.unit}>
+          <dt className={styles.term}>{item.term}</dt>
+          <dd className={styles.description}>
+            <ul>
+              {item.values.map((value, index) => (
+                <li key={index}>{value}</li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
 const COMPANY_PROFILE = [
   {
     term: '会社名',
@@ -34,22 +53,3 @@ const COMPANY_PROFILE = [
     ],
   },
 ];
-
-export default function CompanyProfile() {
-  return (
-    <dl className={styles.definitionlist}>
-      {COMPANY_PROFILE.map((item) => (
-        <div key={item.term} className={styles.unit}>
-          <dt className={styles.term}>{item.term}</dt>
-          <dd className={styles.description}>
-            <ul>
-              {item.values.map((value, index) => (
-                <li key={index}>{value}</li>
-              ))}
-            </ul>
-          </dd>
-        </div>
-      ))}
-    </dl>
-  );
-}

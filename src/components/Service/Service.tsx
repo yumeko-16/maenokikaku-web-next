@@ -1,6 +1,36 @@
 import Image from 'next/image';
 import styles from './Service.module.scss';
 
+export default function Service() {
+  return (
+    <div className={styles.cards}>
+      {SERVICES.map((service) => {
+        return (
+          <article key={service.heading} className={styles.card}>
+            <div className={styles.head}>
+              <h3 className={styles.heading}>{service.heading}</h3>
+
+              <figure className={styles.image}>
+                <Image
+                  src={service.image}
+                  alt=""
+                  width={128}
+                  height={128}
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+
+            <div>
+              <p>{service.description}</p>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  );
+}
+
 const SERVICES = [
   {
     heading: '寺務支援',
@@ -47,33 +77,3 @@ const SERVICES = [
     description: 'Webサイトの制作をおこないます。',
   },
 ];
-
-export default function Service() {
-  return (
-    <div className={styles.cards}>
-      {SERVICES.map((service) => {
-        return (
-          <article key={service.heading} className={styles.card}>
-            <div className={styles.head}>
-              <h3 className={styles.heading}>{service.heading}</h3>
-
-              <figure className={styles.image}>
-                <Image
-                  src={service.image}
-                  alt=""
-                  width={128}
-                  height={128}
-                  loading="lazy"
-                />
-              </figure>
-            </div>
-
-            <div>
-              <p>{service.description}</p>
-            </div>
-          </article>
-        );
-      })}
-    </div>
-  );
-}
