@@ -1,15 +1,15 @@
-import styles from './Problem.module.scss';
+import styles from './Problems.module.scss';
 
-export function Problem() {
+export function Problems() {
   return (
-    <ul className={styles.cards}>
+    <ol className={styles.cards}>
       {PROBLEMS.map((problem) => (
         <li key={problem} className={styles.card}>
           <span className={styles.avatar} aria-hidden></span>
           {problem}
         </li>
       ))}
-    </ul>
+    </ol>
   );
 }
 

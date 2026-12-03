@@ -2,18 +2,23 @@ import Image from 'next/image';
 import { Hero } from '@/components/Hero/Hero';
 import { Section } from '@/components/Section/Section';
 import { Container } from '@/components/Container/Container';
-import {
-  SplitColumns,
-  SplitColumnsFirst,
-  SplitColumnsSecond,
-} from '@/components/SplitColumns/SplitColumns';
 import { Heading } from '@/components/Heading/Heading';
 import { Lead } from '@/components/Lead/Lead';
 import { Spacer } from '@/components/Spacer/Spacer';
 import { LinksContainer } from '@/components/LinksContainer/LinksContainer';
 import { ArrowLink } from '@/components/ArrowLink/ArrowLink';
+import {
+  SplitColumns,
+  SplitColumnsFirst,
+  SplitColumnsSecond,
+} from '@/components/SplitColumns/SplitColumns';
+import {
+  ImageStack,
+  ImageStackMain,
+  ImageStackSub,
+} from '@/components/ImageStack/ImageStack';
 import { Introduction } from '@/components/Introduction/Introduction';
-import { Problem } from '@/components/Problem/Problem';
+import { Problems } from '@/components/Problems/Problems';
 import { Seiran496Points } from '@/components/Seiran496Points/Seiran496Points';
 import { Marquee } from '@/components/Marquee/Marquee';
 import { Service } from '@/components/Service/Service';
@@ -69,6 +74,30 @@ export default function Home() {
         <Container>
           <SplitColumns>
             <SplitColumnsFirst>
+              <ImageStack>
+                <ImageStackMain>
+                  <Image
+                    src="/images/sando.webp"
+                    width="1600"
+                    height="1067"
+                    alt="寺院へと続く参道"
+                    loading="lazy"
+                  />
+                </ImageStackMain>
+
+                <ImageStackSub>
+                  <Image
+                    src="/images/roof.webp"
+                    width="2400"
+                    height="1600"
+                    alt="寺院の屋根"
+                    loading="lazy"
+                  />
+                </ImageStackSub>
+              </ImageStack>
+            </SplitColumnsFirst>
+
+            <SplitColumnsSecond>
               <Heading>
                 寺院管理で、
                 <br />
@@ -76,10 +105,8 @@ export default function Home() {
                 <br />
                 直面していませんか？
               </Heading>
-            </SplitColumnsFirst>
 
-            <SplitColumnsSecond>
-              <Problem />
+              <Problems />
             </SplitColumnsSecond>
           </SplitColumns>
         </Container>

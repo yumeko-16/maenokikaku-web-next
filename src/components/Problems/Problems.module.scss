@@ -2,15 +2,8 @@
 
 .cards {
   display: grid;
+  gap: 20px;
   place-content: center;
-
-  @include mixin.smartphoneScreen {
-    gap: 20px;
-  }
-
-  @include mixin.tabletScreen {
-    gap: 20px;
-  }
 
   @include mixin.laptopScreen {
     gap: 45px;
