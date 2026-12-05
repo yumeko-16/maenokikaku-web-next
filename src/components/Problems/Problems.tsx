@@ -2,11 +2,13 @@ import styles from './Problems.module.scss';
 
 export function Problems() {
   return (
-    <ol className={styles.cards}>
-      {PROBLEMS.map((problem) => (
-        <li key={problem} className={styles.card}>
-          <span className={styles.avatar} aria-hidden></span>
-          {problem}
+    <ol>
+      {PROBLEMS.map((problem, index) => (
+        <li key={problem} className={styles.item}>
+          <span className={styles.num}>
+            {String(index + 1).padStart(2, '0')}
+          </span>
+          <p className={styles.text}>{problem}</p>
         </li>
       ))}
     </ol>
