@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import styles from './Tab.module.scss';
 
-export function Tab() {
+export function Seiran496Features() {
   const [tabIsActive, setTabIsActive] = useState(TABS[0].id);
 
   return (

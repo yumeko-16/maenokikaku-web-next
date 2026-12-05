@@ -5,7 +5,7 @@ import { Container } from '@/components/atoms/Container/Container';
 import { Heading } from '@/components/atoms/Heading/Heading';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
 import { Hero } from '@/components/organisms/Hero/Hero';
-import { Tab } from '@/components/organisms/Tab/Tab';
+import { Seiran496Features } from '@/components/organisms/Seiran496Features/Seiran496Features';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -46,7 +46,7 @@ export default function Expert() {
         <Container>
           <Heading>機能</Heading>
           <Spacer size="sm" />
-          <Tab />
+          <Seiran496Features />
         </Container>
       </Section>
 
