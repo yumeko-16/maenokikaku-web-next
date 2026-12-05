@@ -16,7 +16,7 @@
 .num {
   font-family: var(--font-en);
   font-size: calc(var(--body) * 2);
-  color: #a88a5c;
+  color: var(--accent);
 
   @include mixin.laptopScreen {
     font-size: calc(var(--body) * 2.15);

@@ -169,7 +169,7 @@ export default function Home() {
         </Container>
       </Section>
 
-      <Section variant="accent">
+      <Section variant="main">
         <Container>
           <Heading variant="white">お取引のステップ</Heading>
           <Spacer size="sm" />
