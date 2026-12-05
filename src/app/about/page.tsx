@@ -15,31 +15,6 @@ import { CompanyProfile } from '@/components/organisms/CompanyProfile/CompanyPro
 import { Access } from '@/components/organisms/Access/Access';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
-export async function generateMetadata(): Promise<Metadata> {
-  const pageTitle = '会社情報';
-  const description =
-    '当社は株式会社エクシオテック（旧 大東工業株式会社）の指定販売店として、寺院用ソフト「青藍システム496」の販売、導入指導、サポートを行っています。';
-  const url = `${siteMeta.siteUrl}about/`;
-
-  return {
-    title: {
-      default: pageTitle,
-      template: `%s - ${siteMeta.siteTitle}`,
-    },
-    description,
-    openGraph: {
-      description,
-      url,
-      siteName: siteMeta.siteTitle,
-      locale: siteMeta.siteLocale,
-      type: 'website',
-    },
-    alternates: {
-      canonical: url,
-    },
-  };
-}
-
 export default function About() {
   return (
     <>
@@ -92,4 +67,29 @@ export default function About() {
       </Section>
     </>
   );
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  const pageTitle = '会社情報';
+  const description =
+    '当社は株式会社エクシオテック（旧 大東工業株式会社）の指定販売店として、寺院用ソフト「青藍システム496」の販売、導入指導、サポートを行っています。';
+  const url = `${siteMeta.siteUrl}about/`;
+
+  return {
+    title: {
+      default: pageTitle,
+      template: `%s - ${siteMeta.siteTitle}`,
+    },
+    description,
+    openGraph: {
+      description,
+      url,
+      siteName: siteMeta.siteTitle,
+      locale: siteMeta.siteLocale,
+      type: 'website',
+    },
+    alternates: {
+      canonical: url,
+    },
+  };
 }

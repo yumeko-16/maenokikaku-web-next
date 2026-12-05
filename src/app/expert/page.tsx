@@ -8,31 +8,6 @@ import { Hero } from '@/components/organisms/Hero/Hero';
 import { Seiran496Features } from '@/components/organisms/Seiran496Features/Seiran496Features';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
-export async function generateMetadata(): Promise<Metadata> {
-  const pageTitle = '青藍システム496';
-  const description =
-    '寺院管理ソフト「青藍システム496」は檀家管理、入金管理、法名・戒名作成、棚経管理など寺務を効率化する多機能システムです。';
-  const url = `${siteMeta.siteUrl}expert/`;
-
-  return {
-    title: {
-      default: pageTitle,
-      template: `%s - ${siteMeta.siteTitle}`,
-    },
-    description,
-    openGraph: {
-      description,
-      url,
-      siteName: siteMeta.siteTitle,
-      locale: siteMeta.siteLocale,
-      type: 'website',
-    },
-    alternates: {
-      canonical: url,
-    },
-  };
-}
-
 export default function Expert() {
   return (
     <>
@@ -57,4 +32,29 @@ export default function Expert() {
       </Section>
     </>
   );
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  const pageTitle = '青藍システム496';
+  const description =
+    '寺院管理ソフト「青藍システム496」は檀家管理、入金管理、法名・戒名作成、棚経管理など寺務を効率化する多機能システムです。';
+  const url = `${siteMeta.siteUrl}expert/`;
+
+  return {
+    title: {
+      default: pageTitle,
+      template: `%s - ${siteMeta.siteTitle}`,
+    },
+    description,
+    openGraph: {
+      description,
+      url,
+      siteName: siteMeta.siteTitle,
+      locale: siteMeta.siteLocale,
+      type: 'website',
+    },
+    alternates: {
+      canonical: url,
+    },
+  };
 }
