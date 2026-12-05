@@ -1,4 +1,4 @@
-import { PostBody } from '@/components/PostBody/PostBody';
+import { PostBody } from '@/components/molecules/PostBody/PostBody';
 
 export function CEOMessage() {
   return (

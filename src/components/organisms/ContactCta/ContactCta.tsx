@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import { Spacer } from '@/components/Spacer/Spacer';
-import { Lead } from '@/components/Lead/Lead';
+import { Spacer } from '@/components/atoms/Spacer/Spacer';
+import { Lead } from '@/components/atoms/Lead/Lead';
 import styles from './ContactCta.module.scss';
 
 export function ContactCta() {

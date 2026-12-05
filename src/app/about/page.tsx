@@ -1,19 +1,19 @@
 import type { Metadata } from 'next';
 import { siteMeta } from '@/constants/siteMeta';
-import { Hero } from '@/components/Hero/Hero';
-import { Section } from '@/components/Section/Section';
-import { Container } from '@/components/Container/Container';
+import { Section } from '@/components/atoms/Section/Section';
+import { Container } from '@/components/atoms/Container/Container';
+import { Heading } from '@/components/atoms/Heading/Heading';
+import { Spacer } from '@/components/atoms/Spacer/Spacer';
 import {
   SplitColumns,
   SplitColumnsFirst,
   SplitColumnsSecond,
-} from '@/components/SplitColumns/SplitColumns';
-import { Heading } from '@/components/Heading/Heading';
-import { Spacer } from '@/components/Spacer/Spacer';
-import { CEOMessage } from '@/components/CEOMessage/CEOMessage';
-import { CompanyProfile } from '@/components/CompanyProfile/CompanyProfile';
-import { Access } from '@/components/Access/Access';
-import { ContactCta } from '@/components/ContactCta/ContactCta';
+} from '@/components/molecules/SplitColumns/SplitColumns';
+import { Hero } from '@/components/organisms/Hero/Hero';
+import { CEOMessage } from '@/components/organisms/CEOMessage/CEOMessage';
+import { CompanyProfile } from '@/components/organisms/CompanyProfile/CompanyProfile';
+import { Access } from '@/components/organisms/Access/Access';
+import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = '会社情報';

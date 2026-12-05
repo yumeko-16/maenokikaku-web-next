@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 import { siteMeta } from '@/constants/siteMeta';
-import { Hero } from '@/components/Hero/Hero';
-import { Section } from '@/components/Section/Section';
-import { Container } from '@/components/Container/Container';
-import { Heading } from '@/components/Heading/Heading';
-import { Spacer } from '@/components/Spacer/Spacer';
-import { Tab } from '@/components/Tab/Tab';
-import { ContactCta } from '@/components/ContactCta/ContactCta';
+import { Section } from '@/components/atoms/Section/Section';
+import { Container } from '@/components/atoms/Container/Container';
+import { Heading } from '@/components/atoms/Heading/Heading';
+import { Spacer } from '@/components/atoms/Spacer/Spacer';
+import { Hero } from '@/components/organisms/Hero/Hero';
+import { Tab } from '@/components/organisms/Tab/Tab';
+import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = '青藍システム496';
