@@ -1,30 +1,30 @@
 import Image from 'next/image';
-import { Hero } from '@/components/Hero/Hero';
-import { Section } from '@/components/Section/Section';
-import { Container } from '@/components/Container/Container';
-import { Heading } from '@/components/Heading/Heading';
-import { Lead } from '@/components/Lead/Lead';
-import { Spacer } from '@/components/Spacer/Spacer';
-import { Divider } from '@/components/Divider/Divider';
-import { LinksContainer } from '@/components/LinksContainer/LinksContainer';
-import { ArrowLink } from '@/components/ArrowLink/ArrowLink';
+import { Section } from '@/components/atoms/Section/Section';
+import { Container } from '@/components/atoms/Container/Container';
+import { Heading } from '@/components/atoms/Heading/Heading';
+import { Lead } from '@/components/atoms/Lead/Lead';
+import { Spacer } from '@/components/atoms/Spacer/Spacer';
+import { Divider } from '@/components/atoms/Divider/Divider';
+import { ArrowLink } from '@/components/atoms/ArrowLink/ArrowLink';
+import { Marquee } from '@/components/atoms/Marquee/Marquee';
 import {
   SplitColumns,
   SplitColumnsFirst,
   SplitColumnsSecond,
-} from '@/components/SplitColumns/SplitColumns';
+} from '@/components/molecules/SplitColumns/SplitColumns';
+import { LinksContainer } from '@/components/molecules/LinksContainer/LinksContainer';
 import {
   ImageStack,
   ImageStackMain,
   ImageStackSub,
-} from '@/components/ImageStack/ImageStack';
-import { Introduction } from '@/components/Introduction/Introduction';
-import { Problems } from '@/components/Problems/Problems';
-import { Seiran496Points } from '@/components/Seiran496Points/Seiran496Points';
-import { Marquee } from '@/components/Marquee/Marquee';
-import { Service } from '@/components/Service/Service';
-import { Flow } from '@/components/Flow/Flow';
-import { ContactCta } from '@/components/ContactCta/ContactCta';
+} from '@/components/molecules/ImageStack/ImageStack';
+import { Hero } from '@/components/organisms/Hero/Hero';
+import { Introduction } from '@/components/organisms/Introduction/Introduction';
+import { Problems } from '@/components/organisms/Problems/Problems';
+import { Seiran496Points } from '@/components/organisms/Seiran496Points/Seiran496Points';
+import { Service } from '@/components/organisms/Service/Service';
+import { Flow } from '@/components/organisms/Flow/Flow';
+import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
 export default function Home() {
   return (

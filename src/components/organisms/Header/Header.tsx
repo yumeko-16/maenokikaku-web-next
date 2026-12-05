@@ -1,9 +1,9 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { Container } from '@/components/Container/Container';
-import { Logo } from '@/components/Logo/Logo';
-import { Nav } from '@/components/Nav/Nav';
+import { Container } from '@/components/atoms/Container/Container';
+import { Logo } from '@/components/atoms/Logo/Logo';
+import { Nav } from '@/components/molecules/Nav/Nav';
 import styles from './Header.module.scss';
 
 export function Header() {
