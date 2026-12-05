@@ -1,74 +1,29 @@
 @use '@/styles/mixin';
 
-.cards {
+.item {
   display: grid;
+  grid-template-columns: auto 1fr;
   gap: 20px;
-  place-content: center;
+  align-items: baseline;
+  padding: 22px 0 24px;
+  border-bottom: 1px solid var(--sub-light);
 
   @include mixin.laptopScreen {
-    gap: 45px;
+    gap: 30px;
   }
 }
 
-.card {
-  display: grid;
-  grid-template-columns: 50px 1fr;
-  gap: 20px;
-  font-weight: 700;
-  background: var(--white);
-  border-radius: 8px;
-  box-shadow: 0 7px 16px 0 rgb(0 0 0 / 7%);
-
-  @include mixin.smartphoneScreen {
-    padding: 20px;
-  }
-
-  @include mixin.tabletScreen {
-    padding: 20px 30px;
-  }
+.num {
+  font-family: var(--font-en);
+  font-size: calc(var(--body) * 2);
+  color: #a88a5c;
 
   @include mixin.laptopScreen {
-    align-items: center;
-  }
-
-  &:last-child {
-    margin-bottom: 0;
+    font-size: calc(var(--body) * 2.15);
   }
 }
 
-.avatar {
-  position: relative;
-  width: 50px;
-  aspect-ratio: 1;
-  border-radius: 50%;
-
-  .card:nth-child(1) & {
-    background-color: #63e6be;
-  }
-
-  .card:nth-child(2) & {
-    background-color: #74c0fc;
-  }
-
-  .card:nth-child(3) & {
-    background-color: #ffd43b;
-  }
-
-  .card:nth-child(4) & {
-    background-color: #b197fc;
-  }
-
-  &::before {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    display: inline-block;
-    width: 30px;
-    aspect-ratio: 1;
-    content: '';
-    background-image: url('/images/icon_user-tie-solid-full.svg');
-    background-repeat: no-repeat;
-    background-size: contain;
-    transform: translate(-50%, -50%);
-  }
+.text {
+  font-family: var(--font-mincho);
+  line-height: 1.9;
 }
