@@ -1,6 +1,6 @@
 import { PostBody } from '@/components/molecules/PostBody/PostBody';
 
-export function CEOMessage() {
+export function CeoMessage() {
   return (
     <PostBody>
       <p>

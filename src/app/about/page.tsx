@@ -10,7 +10,7 @@ import {
   SplitColumnsSecond,
 } from '@/components/molecules/SplitColumns/SplitColumns';
 import { Hero } from '@/components/organisms/Hero/Hero';
-import { CEOMessage } from '@/components/organisms/CEOMessage/CEOMessage';
+import { CeoMessage } from '@/components/organisms/CeoMessage/CeoMessage';
 import { CompanyProfile } from '@/components/organisms/CompanyProfile/CompanyProfile';
 import { Access } from '@/components/organisms/Access/Access';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
@@ -63,7 +63,7 @@ export default function About() {
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
-              <CEOMessage />
+              <CeoMessage />
             </SplitColumnsSecond>
           </SplitColumns>
         </Container>
