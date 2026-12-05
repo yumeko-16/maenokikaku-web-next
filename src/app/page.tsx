@@ -71,7 +71,7 @@ export default function Home() {
         </Container>
       </Section>
 
-      <Section variant="main">
+      <Section variant="alternate">
         <Container>
           <SplitColumns>
             <SplitColumnsFirst>
