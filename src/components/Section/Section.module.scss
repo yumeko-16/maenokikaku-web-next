@@ -7,7 +7,7 @@
     background-color: var(--base-alternate);
   }
 
-  &[data-variant='accent'] {
-    background-color: var(--accent);
+  &[data-variant='main'] {
+    background-color: var(--main);
   }
 }

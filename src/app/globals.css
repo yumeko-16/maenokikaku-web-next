@@ -4,9 +4,10 @@
   --black: #1b1d2a;
   --base: #fbfaf6;
   --base-alternate: #f3f1ea;
+  --main: #15182a;
+  --accent: #a88a5c;
   --sub: #6c6f7b;
   --sub-light: #dcdad2;
-  --accent: #15182a;
   --primary: #0079bf;
   --gradation: linear-gradient(to right, #6b90db 0%, #66d5e9 100%);
 
