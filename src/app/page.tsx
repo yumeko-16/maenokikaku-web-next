@@ -5,6 +5,7 @@ import { Container } from '@/components/Container/Container';
 import { Heading } from '@/components/Heading/Heading';
 import { Lead } from '@/components/Lead/Lead';
 import { Spacer } from '@/components/Spacer/Spacer';
+import { Divider } from '@/components/Divider/Divider';
 import { LinksContainer } from '@/components/LinksContainer/LinksContainer';
 import { ArrowLink } from '@/components/ArrowLink/ArrowLink';
 import {
@@ -105,7 +106,8 @@ export default function Home() {
                 <br />
                 直面していませんか？
               </Heading>
-
+              <Spacer size="md" />
+              <Divider />
               <Problems />
             </SplitColumnsSecond>
           </SplitColumns>
