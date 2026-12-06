@@ -1,6 +1,8 @@
-.root {
+.horizontal {
   height: 1px;
-  margin: 0;
-  background-color: var(--main);
-  border: none;
+}
+
+.vertical {
+  width: 1px;
+  min-height: 80px;
 }
