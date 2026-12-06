@@ -6,6 +6,7 @@ import { Lead } from '@/components/atoms/Lead/Lead';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
 import { Divider } from '@/components/atoms/Divider/Divider';
 import { ArrowLink } from '@/components/atoms/ArrowLink/ArrowLink';
+import { SolutionMessage } from '@/components/atoms/SolutionMessage/SolutionMessage';
 import { Marquee } from '@/components/atoms/Marquee/Marquee';
 import {
   SplitColumns,
@@ -110,6 +111,8 @@ export default function Home() {
           </SplitColumns>
           <Spacer size="xl" />
           <Divider orientation="vertical" />
+          <Spacer size="sm" />
+          <SolutionMessage />
         </Container>
       </Section>
 
