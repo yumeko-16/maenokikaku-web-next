@@ -1,5 +1,9 @@
 @import 'tailwindcss';
 
+@theme {
+  --breakpoint-tablet: 768px;
+}
+
 :root {
   /* Color */
   --white: #fff;
