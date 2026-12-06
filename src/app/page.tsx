@@ -58,7 +58,6 @@ export default function Home() {
                 仕組みで支える。
               </Heading>
             </SplitColumnsFirst>
-
             <SplitColumnsSecond>
               <Introduction />
               <Spacer size="sm" />
@@ -85,7 +84,6 @@ export default function Home() {
                     loading="lazy"
                   />
                 </ImageStackMain>
-
                 <ImageStackSub>
                   <Image
                     src="/images/roof.webp"
@@ -97,7 +95,6 @@ export default function Home() {
                 </ImageStackSub>
               </ImageStack>
             </SplitColumnsFirst>
-
             <SplitColumnsSecond>
               <Heading>
                 寺院管理で、
@@ -111,6 +108,8 @@ export default function Home() {
               <Problems />
             </SplitColumnsSecond>
           </SplitColumns>
+          <Spacer size="xl" />
+          <Divider orientation="vertical" />
         </Container>
       </Section>
 
@@ -128,7 +127,6 @@ export default function Home() {
                 />
               </figure>
             </SplitColumnsFirst>
-
             <SplitColumnsSecond>
               <Heading>青藍システム496</Heading>
               <Spacer size="sm" />
@@ -163,7 +161,6 @@ export default function Home() {
               </Lead>
             </SplitColumnsSecond>
           </SplitColumns>
-
           <Spacer size="sm" />
           <Service />
         </Container>
