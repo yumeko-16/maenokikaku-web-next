@@ -1,11 +1,17 @@
-import styles from './Seiran496Points.module.scss';
-
 export function Seiran496Points() {
   return (
-    <ul className={styles.points}>
-      {POINTS.map((point) => (
-        <li key={point} className={styles.point}>
-          {point}
+    <ul>
+      {POINTS.map((point, index) => (
+        <li
+          key={point}
+          className="flex items-center gap-[22] border-be border-(--sub-light) py-[15] leading-[2] font-medium first-of-type:border-t first-of-type:border-(--sub-light)"
+        >
+          <span className="font-(family-name:--font-en) text-[calc(var(--body)*1.15)] text-(--accent)">
+            {String(index + 1).padStart(2, '0')}
+          </span>
+          <p className="font-(family-name:--font-gothic) text-[calc(var(--body)*0.875)]">
+            {point}
+          </p>
         </li>
       ))}
     </ul>
