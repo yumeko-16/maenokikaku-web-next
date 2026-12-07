@@ -1,20 +1,38 @@
 import type { Metadata } from 'next';
 import { siteMeta } from '@/constants/siteMeta';
-import Hero from '@/components/Hero/Hero';
-import Section from '@/components/Section/Section';
-import Container from '@/components/Container/Container';
-import Heading from '@/components/Heading/Heading';
-import Tab from '@/components/Tab/Tab';
+import { Section } from '@/components/atoms/Section/Section';
+import { Container } from '@/components/atoms/Container/Container';
+import { Heading } from '@/components/atoms/Heading/Heading';
+import { Spacer } from '@/components/atoms/Spacer/Spacer';
+import { Hero } from '@/components/organisms/Hero/Hero';
+import { Seiran496Features } from '@/components/organisms/Seiran496Features/Seiran496Features';
+import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
-const PAGE_CONTENT = {
-  hero: {
-    heading: '青藍システム496',
-    subHeading: '寺院エキスパートと高い互換性を持つ寺院管理ソフト',
-  },
-  tab: {
-    heading: '機能',
-  },
-};
+export default function Expert() {
+  return (
+    <>
+      <Hero
+        heading="青藍システム496"
+        subHeading="寺院エキスパートと高い互換性を持つ寺院管理ソフト"
+        page="expert"
+      />
+
+      <Section>
+        <Container>
+          <Heading>機能</Heading>
+          <Spacer size="sm" />
+          <Seiran496Features />
+        </Container>
+      </Section>
+
+      <Section>
+        <Container>
+          <ContactCta />
+        </Container>
+      </Section>
+    </>
+  );
+}
 
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = '青藍システム496';
@@ -39,22 +57,4 @@ export async function generateMetadata(): Promise<Metadata> {
       canonical: url,
     },
   };
-}
-
-export default function Expert() {
-  return (
-    <>
-      <Hero
-        heading={PAGE_CONTENT.hero.heading}
-        subHeading={PAGE_CONTENT.hero.subHeading}
-      />
-
-      <Section>
-        <Container>
-          <Heading>{PAGE_CONTENT.tab.heading}</Heading>
-          <Tab />
-        </Container>
-      </Section>
-    </>
-  );
 }

@@ -1,0 +1,31 @@
+.container {
+  position: relative;
+  padding-bottom: 18%;
+}
+
+.main,
+.sub {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--main);
+}
+
+.main {
+  width: 82%;
+  aspect-ratio: 4 / 5;
+}
+
+.sub {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 46%;
+  aspect-ratio: 1;
+  border: 8px solid var(--base);
+}
+
+.main img,
+.sub img {
+  height: 100%;
+  object-fit: cover;
+}

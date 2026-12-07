@@ -15,18 +15,26 @@
     "resend": "^6.9.4"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "26.6.5",
     "@types/react": "19.3.0",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^10.13.0",
+    "eslint": "^9.39.5",
     "eslint-config-next": "^16.4.3",
-    "prettier": "^3.9.10",
-    "sass": "^1.106.1",
+    "postcss": "^8.5.34",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "sass": "^1.108.2",
     "stylelint": "^17.16.0",
     "stylelint-config-prettier-scss": "^1.0.0",
     "stylelint-config-recess-order": "^7.9.0",
     "stylelint-config-standard-scss": "^17.0.0",
     "stylelint-order": "^8.1.2",
+    "tailwindcss": "^4.3.5",
     "typescript": "6.0.3"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.5.1": true,
+    "unrs-resolver@1.12.2": true
   }
 }

@@ -1,34 +1,73 @@
 import type { Metadata } from 'next';
 import { siteMeta } from '@/constants/siteMeta';
-import Hero from '@/components/Hero/Hero';
-import Section from '@/components/Section/Section';
-import Container from '@/components/Container/Container';
-import Heading from '@/components/Heading/Heading';
-import CEOMessage from '@/components/CEOMessage/CEOMessage';
-import CompanyProfile from '@/components/CompanyProfile/CompanyProfile';
-import Access from '@/components/Access/Access';
+import { Section } from '@/components/atoms/Section/Section';
+import { Container } from '@/components/atoms/Container/Container';
+import { Heading } from '@/components/atoms/Heading/Heading';
+import { Spacer } from '@/components/atoms/Spacer/Spacer';
+import {
+  SplitColumns,
+  SplitColumnsFirst,
+  SplitColumnsSecond,
+} from '@/components/molecules/SplitColumns/SplitColumns';
+import { Hero } from '@/components/organisms/Hero/Hero';
+import { CeoMessage } from '@/components/organisms/CeoMessage/CeoMessage';
+import { CompanyProfile } from '@/components/organisms/CompanyProfile/CompanyProfile';
+import { Access } from '@/components/organisms/Access/Access';
+import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
-const PAGE_CONTENT = {
-  hero: {
-    heading: '会社情報',
-    subHeading: (
-      <>
-        ご寺院さまの運営を幅広く支えるため、
-        <wbr />
-        業務に寄り添ったサービスとサポートを提供しています。
-      </>
-    ),
-  },
-  ceoMessage: {
-    heading: '代表メッセージ',
-  },
-  companyProfile: {
-    heading: '会社概要',
-  },
-  access: {
-    heading: 'アクセス',
-  },
-};
+export default function About() {
+  return (
+    <>
+      <Hero
+        heading="会社情報"
+        subHeading={
+          <>
+            ご寺院さまの運営を幅広く支えるため、
+            <wbr />
+            業務に寄り添ったサービスとサポートを提供しています。
+          </>
+        }
+        page="about"
+      />
+
+      <Section>
+        <Container>
+          <SplitColumns>
+            <SplitColumnsFirst>
+              <Heading>代表メッセージ</Heading>
+            </SplitColumnsFirst>
+
+            <SplitColumnsSecond>
+              <CeoMessage />
+            </SplitColumnsSecond>
+          </SplitColumns>
+        </Container>
+      </Section>
+
+      <Section>
+        <Container>
+          <Heading>会社概要</Heading>
+          <Spacer size="sm" />
+          <CompanyProfile />
+        </Container>
+      </Section>
+
+      <Section>
+        <Container>
+          <Heading>アクセス</Heading>
+          <Spacer size="sm" />
+          <Access />
+        </Container>
+      </Section>
+
+      <Section>
+        <Container>
+          <ContactCta />
+        </Container>
+      </Section>
+    </>
+  );
+}
 
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = '会社情報';
@@ -53,36 +92,4 @@ export async function generateMetadata(): Promise<Metadata> {
       canonical: url,
     },
   };
-}
-
-export default function About() {
-  return (
-    <>
-      <Hero
-        heading={PAGE_CONTENT.hero.heading}
-        subHeading={PAGE_CONTENT.hero.subHeading}
-      />
-
-      <Section>
-        <Container>
-          <Heading>{PAGE_CONTENT.ceoMessage.heading}</Heading>
-          <CEOMessage />
-        </Container>
-      </Section>
-
-      <Section>
-        <Container>
-          <Heading>{PAGE_CONTENT.companyProfile.heading}</Heading>
-          <CompanyProfile />
-        </Container>
-      </Section>
-
-      <Section variant="base">
-        <Container>
-          <Heading>{PAGE_CONTENT.access.heading}</Heading>
-          <Access />
-        </Container>
-      </Section>
-    </>
-  );
 }

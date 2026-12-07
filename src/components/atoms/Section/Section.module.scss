@@ -1,0 +1,13 @@
+@use '@/styles/mixin';
+
+.root {
+  padding: clamp(96px, 11vw, 168px) 0;
+
+  &[data-variant='alternate'] {
+    background-color: var(--base-alternate);
+  }
+
+  &[data-variant='main'] {
+    background-color: var(--main);
+  }
+}
