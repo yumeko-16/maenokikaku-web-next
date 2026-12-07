@@ -132,11 +132,11 @@ export default function Home() {
             </SplitColumnsFirst>
             <SplitColumnsSecond>
               <Heading>青藍システム496</Heading>
-              <Spacer size="sm" />
+              <Spacer size="xs" />
               <Lead>
-                <p>お悩みは、すべて「青藍システム496」で解決できます。</p>
+                <p>寺院エキスパートと高い互換性を持つ寺院管理ソフト</p>
               </Lead>
-              <Spacer size="sm" />
+              <Spacer size="xs" />
               <Seiran496Points />
               <Spacer size="sm" />
               <ArrowLink href="/expert/" text="もっと詳しく" />
