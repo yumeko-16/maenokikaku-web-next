@@ -23,9 +23,9 @@ import { Hero } from '@/components/organisms/Hero/Hero';
 import { Introduction } from '@/components/organisms/Introduction/Introduction';
 import { Problems } from '@/components/organisms/Problems/Problems';
 import { Seiran496Points } from '@/components/organisms/Seiran496Points/Seiran496Points';
-import { Service } from '@/components/organisms/Service/Service';
 import { Flow } from '@/components/organisms/Flow/Flow';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
+import { ServiceCards } from '@/components/ServiceCards';
 
 export default function Home() {
   return (
@@ -165,7 +165,7 @@ export default function Home() {
             </SplitColumnsSecond>
           </SplitColumns>
           <Spacer size="sm" />
-          <Service />
+          <ServiceCards />
         </Container>
       </Section>
 
