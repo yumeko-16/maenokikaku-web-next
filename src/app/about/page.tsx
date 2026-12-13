@@ -4,6 +4,7 @@ import { Section } from '@/components/atoms/Section/Section';
 import { Container } from '@/components/atoms/Container/Container';
 import { Heading } from '@/components/atoms/Heading/Heading';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
+import { Divider } from '@/components/atoms/Divider/Divider';
 import {
   SplitColumns,
   SplitColumnsFirst,
@@ -47,7 +48,8 @@ export default function About() {
       <Section>
         <Container>
           <Heading>会社概要</Heading>
-          <Spacer size="sm" />
+          <Spacer size="md" />
+          <Divider />
           <CompanyProfile />
         </Container>
       </Section>
