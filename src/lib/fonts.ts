@@ -5,7 +5,7 @@ import {
 } from 'next/font/google';
 
 export const cormorantGaramond = Cormorant_Garamond({
-  weight: ['400', '500'],
+  weight: ['400', '500', '600'],
   subsets: ['latin'],
   variable: '--font-cormorant-garamond',
   display: 'swap',
