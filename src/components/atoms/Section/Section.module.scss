@@ -2,12 +2,39 @@
 
 .root {
   padding: clamp(96px, 11vw, 168px) 0;
+}
 
-  &[data-variant='alternate'] {
-    background-color: var(--base-alternate);
+.root[data-variant='alternate'] {
+  background-color: var(--base-alternate);
+}
+
+.root[data-variant='main'] {
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+  background-color: var(--main);
+  isolation: isolate;
+
+  &::before,
+  &::after {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    content: '';
   }
 
-  &[data-variant='main'] {
-    background-color: var(--main);
+  &::before {
+    background: url('/images/kairo.webp') center / cover no-repeat;
+    opacity: 0.28;
+    filter: grayscale(1);
+  }
+
+  &::after {
+    background: linear-gradient(
+      180deg,
+      var(--main),
+      rgb(21 24 42 / 40%) 40%,
+      var(--main)
+    );
   }
 }
