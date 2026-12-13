@@ -95,7 +95,7 @@
   font-size: var(--display);
   font-weight: 500;
   line-height: 1.32;
-  color: var(--white);
+  color: var(--color-white);
   letter-spacing: 0.02em;
   text-shadow: 0 2px 30px rgb(0 0 0 / 25%);
 }
@@ -105,7 +105,7 @@
   font-size: calc(var(--body) * 0.82);
   font-variant: small-caps;
   line-height: 2;
-  color: rgb(from var(--white) r g b / 85%);
+  color: rgb(from var(--color-white) r g b / 85%);
 
   &[data-lang-en] {
     font-family: var(--font-en);
