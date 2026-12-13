@@ -3,4 +3,6 @@
   font-size: calc(var(--body) * 0.875);
   line-height: 2;
   color: var(--sub);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
