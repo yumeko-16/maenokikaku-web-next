@@ -27,7 +27,7 @@ export function Step({ number, heading, description }: Props) {
 
       <Spacer size="xs" />
 
-      <p className="font-(family-name:--font-gothic) text-[calc(var(--body)*0.85)] leading-[1.95] wrap-anywhere break-keep text-white/75">
+      <p className="text-[calc(var(--body)*0.85)] leading-[1.95] wrap-anywhere break-keep text-white/75">
         {description}
       </p>
     </li>

@@ -28,7 +28,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 2em;
-  font-family: var(--font-gothic);
   font-size: calc(var(--body) * 0.75);
 
   @include mixin.tabletScreen {
