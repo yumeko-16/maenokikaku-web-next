@@ -60,14 +60,12 @@
 }
 
 .label {
-  font-family: var(--font-gothic);
   font-size: calc(var(--body) * 0.675);
   color: var(--sub);
 }
 
 .text {
   margin-top: 15px;
-  font-family: var(--font-gothic);
   font-weight: 500;
   word-break: keep-all;
   overflow-wrap: anywhere;

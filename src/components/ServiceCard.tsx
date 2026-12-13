@@ -50,7 +50,7 @@ export function ServiceCard({
           {heading}
         </h3>
 
-        <p className="font-(family-name:--font-gothic) text-[calc(var(--body)*0.8)] leading-[1.9] text-white/82">
+        <p className="text-[calc(var(--body)*0.8)] leading-[1.9] text-white/82">
           {description}
         </p>
       </div>

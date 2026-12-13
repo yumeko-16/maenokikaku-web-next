@@ -9,9 +9,7 @@ export function Seiran496Points() {
           <span className="font-(family-name:--font-en) text-[calc(var(--body)*1.15)] text-(--accent)">
             {String(index + 1).padStart(2, '0')}
           </span>
-          <p className="font-(family-name:--font-gothic) text-[calc(var(--body)*0.875)]">
-            {point}
-          </p>
+          <p className="text-[calc(var(--body)*0.875)]">{point}</p>
         </li>
       ))}
     </ul>
