@@ -31,7 +31,7 @@
   color: #666;
   text-align: center;
   cursor: pointer;
-  background-color: var(--white);
+  background-color: var(--color-white);
 
   @include mixin.smartphoneScreen {
     padding: 10px 1em;
