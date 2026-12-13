@@ -24,7 +24,7 @@ import { Introduction } from '@/components/organisms/Introduction/Introduction';
 import { Problems } from '@/components/organisms/Problems/Problems';
 import { Seiran496Points } from '@/components/organisms/Seiran496Points/Seiran496Points';
 import { ServiceCards } from '@/components/ServiceCards';
-import { Flow } from '@/components/organisms/Flow/Flow';
+import { Steps } from '@/components/Steps';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
 export default function Home() {
@@ -172,12 +172,16 @@ export default function Home() {
       <Section variant="main">
         <Container>
           <Heading variant="white">お取引のステップ</Heading>
-          <Spacer size="sm" />
+          <Spacer size="xs" />
           <Lead>
-            <p>お問い合わせからご契約まで、丁寧にご案内いたします。</p>
+            <p>
+              お問い合わせからご契約まで、
+              <wbr />
+              丁寧にご案内いたします。
+            </p>
           </Lead>
-          <Spacer size="sm" />
-          <Flow />
+          <Spacer size="lg" />
+          <Steps />
         </Container>
       </Section>
 
