@@ -36,6 +36,16 @@ export default function About() {
           <SplitColumns>
             <SplitColumnsFirst>
               <Heading>代表メッセージ</Heading>
+
+              <Spacer size="md" />
+
+              <p className="font-(family-name:--font-mincho) text-[calc(var(--body)*1.6)] leading-[1.65] font-medium tracking-[0.04em]">
+                ユーザーさまの
+                <br />
+                信頼に応えられる
+                <br />
+                サービスを。
+              </p>
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
