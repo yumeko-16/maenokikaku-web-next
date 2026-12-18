@@ -1,29 +1,21 @@
+import styles from './CompanyProfile.module.scss';
+
 export function CompanyProfile() {
   return (
     <dl>
       {COMPANY_INFO.map(({ label, content }) => (
-        <div
-          key={label}
-          className="grid gap-y-[8] border-b border-b-(--sub-light) py-[22] text-[calc(var(--body)*0.875)] leading-[2] md:grid-cols-[240px_1fr] md:py-[30]"
-        >
-          <dt className="font-(family-name:--font-mincho) font-medium tracking-[0.1em]">
-            {label}
-          </dt>
-          <dd className="tracking-[0.06em]">{content}</dd>
+        <div key={label} className={styles.group}>
+          <dt className={styles.term}>{label}</dt>
+          <dd className={styles.description}>{content}</dd>
         </div>
       ))}
 
-      <div className="grid gap-y-[8] border-b border-b-(--sub-light) py-[22] text-[calc(var(--body)*0.875)] leading-[2] md:grid-cols-[240px_1fr] md:py-[30]">
-        <dt className="font-(family-name:--font-mincho) font-medium tracking-[0.1em]">
-          事業内容
-        </dt>
-        <dd className="tracking-[0.06em]">
-          <ul className="grid gap-x-8 gap-y-2 md:grid-cols-2">
+      <div className={styles.group}>
+        <dt className={styles.term}>事業内容</dt>
+        <dd className={styles.description}>
+          <ul className={styles.list}>
             {BUSINESSES.map((business) => (
-              <li
-                key={business}
-                className="relative ps-[22px] before:absolute before:start-0 before:top-[1em] before:h-px before:w-3 before:bg-(--main)"
-              >
+              <li key={business} className={styles.item}>
                 {business}
               </li>
             ))}
@@ -56,35 +48,33 @@ const COMPANY_INFO = [
   {
     label: '連絡先',
     content: (
-      <div className="grid gap-1">
-        <p>
-          <span className="inline-block min-w-[4em] font-(family-name:--font-en) font-semibold tracking-[0.1em] text-(--sub)">
-            TEL
-          </span>
-          <a href="tel:09026793570" className="border-b border-b-(--sub-light)">
-            090-2679-3570
-          </a>
-        </p>
+      <dl className={styles.contacts}>
+        <div className={styles.gridContainer}>
+          <dt className={styles.contactTerm}>TEL</dt>
+          <dd>
+            <a className={styles.link} href="tel:09026793570">
+              090-2679-3570
+            </a>
+          </dd>
+        </div>
 
-        <p>
-          <span className="inline-block min-w-[4em] font-(family-name:--font-en) font-semibold tracking-[0.1em] text-(--sub)">
-            FAX
-          </span>
-          049-292-5186
-        </p>
+        <div className={styles.gridContainer}>
+          <dt className={styles.contactTerm}>FAX</dt>
+          <dd>049-292-5186</dd>
+        </div>
 
-        <p>
-          <span className="inline-block min-w-[4em] font-(family-name:--font-en) font-semibold tracking-[0.1em] text-(--sub)">
-            MAIL
-          </span>
-          <a
-            href="mailto:maenokikaku@email.plala.or.jp"
-            className="border-b border-b-(--sub-light)"
-          >
-            maenokikaku@email.plala.or.jp
-          </a>
-        </p>
-      </div>
+        <div className={styles.gridContainer}>
+          <dt className={styles.contactTerm}>MAIL</dt>
+          <dd>
+            <a
+              className={styles.link}
+              href="mailto:maenokikaku@email.plala.or.jp"
+            >
+              maenokikaku@email.plala.or.jp
+            </a>
+          </dd>
+        </div>
+      </dl>
     ),
   },
 ];
