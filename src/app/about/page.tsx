@@ -15,6 +15,7 @@ import { CeoMessage } from '@/components/organisms/CeoMessage/CeoMessage';
 import { CompanyProfile } from '@/components/organisms/CompanyProfile/CompanyProfile';
 import { Access } from '@/components/organisms/Access/Access';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
+import { Catch } from '@/components/Catch/Catch';
 
 export default function About() {
   return (
@@ -39,13 +40,7 @@ export default function About() {
 
               <Spacer size="md" />
 
-              <p className="font-(family-name:--font-mincho) text-[calc(var(--body)*1.6)] leading-[1.65] font-medium tracking-[0.04em]">
-                ユーザーさまの
-                <br />
-                信頼に応えられる
-                <br />
-                サービスを。
-              </p>
+              <Catch />
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
