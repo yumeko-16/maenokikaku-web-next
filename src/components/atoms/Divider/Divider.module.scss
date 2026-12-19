@@ -1,0 +1,15 @@
+.horizontal,
+.vertical {
+  margin-inline: auto;
+  background-color: var(--main);
+  border: 0;
+}
+
+.horizontal {
+  height: 1px;
+}
+
+.vertical {
+  width: 1px;
+  min-height: 80px;
+}

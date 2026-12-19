@@ -1,0 +1,8 @@
+@use '@/styles/mixin';
+
+.list {
+  @include mixin.laptopScreen {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

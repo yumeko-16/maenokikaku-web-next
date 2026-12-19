@@ -1,9 +1,10 @@
 import type { ReactNode } from 'react';
 import type { Metadata } from 'next';
 import '@/app/globals.css';
+import { cormorantGaramond, notoSansJp, zenOldMincho } from '@/lib/fonts';
 import { siteMeta } from '@/constants/siteMeta';
-import Header from '@/components/Header/Header';
-import Footer from '@/components/Footer/Footer';
+import { Header } from '@/components/organisms/Header/Header';
+import { Footer } from '@/components/organisms/Footer/Footer';
 
 type Props = {
   children: ReactNode;
@@ -42,7 +43,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Props) {
   return (
-    <html lang="ja">
+    <html
+      lang="ja"
+      className={`${cormorantGaramond.variable} ${notoSansJp.variable} ${zenOldMincho.variable}`}
+    >
       <body>
         <Header />
 

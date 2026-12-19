@@ -1,0 +1,24 @@
+@use '@/styles/mixin';
+
+.default,
+.large {
+  font-family: var(--font-mincho);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.large {
+  font-size: calc(var(--heading2) * 0.85);
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: 0.04em;
+
+  @include mixin.tabletScreen {
+    font-size: var(--heading2);
+  }
+}
+
+.large em {
+  font-size: 1.3em;
+  font-style: normal;
+}

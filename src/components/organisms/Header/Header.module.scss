@@ -1,0 +1,22 @@
+@use '@/styles/mixin';
+
+.default,
+.scrolled {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  display: grid;
+  align-items: center;
+  width: 100%;
+  height: var(--space-header);
+}
+
+.scrolled {
+  background-color: rgb(from var(--base) r g b / 90%);
+  box-shadow: 0 1px 0 var(--sub-light);
+  backdrop-filter: blur(12px);
+}
+
+.flexContainer {
+  @include mixin.spaceBetween;
+}
