@@ -24,7 +24,7 @@ import { Introduction } from '@/components/organisms/Introduction/Introduction';
 import { Problems } from '@/components/organisms/Problems/Problems';
 import { Seiran496Points } from '@/components/organisms/Seiran496Points/Seiran496Points';
 import { ServiceCards } from '@/components/ServiceCards';
-import { Steps } from '@/components/Steps';
+import { Steps } from '@/components/Steps/Steps';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
 export default function Home() {
