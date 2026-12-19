@@ -16,6 +16,12 @@
   }
 }
 
+@mixin desktopScreen {
+  @media (min-width: (1280px)) {
+    @content;
+  }
+}
+
 @mixin hover {
   @media (hover: hover) and (pointer: fine) {
     &:hover {

@@ -1,8 +1,9 @@
-import { ServiceCard } from '@/components/ServiceCard';
+import { ServiceCard } from '@/components/ServiceCard/ServiceCard';
+import styles from './ServiceCards.module.scss';
 
 export function ServiceCards() {
   return (
-    <div className="grid gap-[10px] md:grid-cols-2 md:gap-[14px] xl:grid-cols-4">
+    <div className={styles.root}>
       {services.map((service) => (
         <ServiceCard key={service.number} {...service} />
       ))}
