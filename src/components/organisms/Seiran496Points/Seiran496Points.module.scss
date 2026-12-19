@@ -1,0 +1,23 @@
+.item {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  padding-block: 15px;
+  font-weight: 500;
+  line-height: 2;
+  border-block-end: 1px solid var(--sub-light);
+
+  &:first-of-type {
+    border-block-start: 1px solid var(--sub-light);
+  }
+}
+
+.number {
+  font-family: var(--font-en);
+  font-size: calc(var(--body) * 1.15);
+  color: var(--accent);
+}
+
+.text {
+  font-size: calc(var(--body) * 0.875);
+}
