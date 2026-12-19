@@ -1,15 +1,15 @@
+import styles from './Seiran496Points.module.scss';
+
 export function Seiran496Points() {
   return (
     <ul>
       {POINTS.map((point, index) => (
-        <li
-          key={point}
-          className="flex items-center gap-[22] border-be border-(--sub-light) py-[15] leading-[2] font-medium first-of-type:border-t first-of-type:border-(--sub-light)"
-        >
-          <span className="font-(family-name:--font-en) text-[calc(var(--body)*1.15)] text-(--accent)">
+        <li key={point} className={styles.item}>
+          <span className={styles.number}>
             {String(index + 1).padStart(2, '0')}
           </span>
-          <p className="text-[calc(var(--body)*0.875)]">{point}</p>
+
+          <p className={styles.text}>{point}</p>
         </li>
       ))}
     </ul>
