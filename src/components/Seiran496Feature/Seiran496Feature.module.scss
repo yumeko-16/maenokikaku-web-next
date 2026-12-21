@@ -1,0 +1,44 @@
+.wrapper {
+  position: relative;
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+  background: linear-gradient(140deg, #1a2347, var(--main-light));
+
+  @mixin hover {
+    .main {
+      transform: translate(-6px, -6px);
+    }
+
+    .sub {
+      transform: translate(6px, 6px);
+    }
+  }
+
+  &::before {
+    position: absolute;
+    inset: 0;
+    content: '';
+    background: url('/images/seigaiha-dark.svg') repeat;
+    opacity: 0.5;
+  }
+}
+
+.main,
+.sub {
+  position: absolute;
+  background: var(--white);
+  box-shadow: 0 30px 60px -20px rgb(0 0 0 / 60%);
+  transition: transform 1.2s var(--ease-out);
+}
+
+.main {
+  top: 13%;
+  left: 8%;
+  width: 66%;
+}
+
+.sub {
+  right: 7%;
+  bottom: 10%;
+  width: 36%;
+}

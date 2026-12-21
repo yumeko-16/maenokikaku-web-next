@@ -22,6 +22,7 @@ import {
 import { Hero } from '@/components/organisms/Hero/Hero';
 import { Introduction } from '@/components/organisms/Introduction/Introduction';
 import { Problems } from '@/components/organisms/Problems/Problems';
+import { Seiran496Feature } from '@/components/Seiran496Feature/Seiran496Feature';
 import { Seiran496Points } from '@/components/organisms/Seiran496Points/Seiran496Points';
 import { ServiceCards } from '@/components/ServiceCards/ServiceCards';
 import { Steps } from '@/components/Steps/Steps';
@@ -120,15 +121,7 @@ export default function Home() {
         <Container>
           <SplitColumns>
             <SplitColumnsFirst>
-              <figure>
-                <Image
-                  src="/images/seiran496/main.webp"
-                  alt="青藍システム496のメイン画面"
-                  width={434}
-                  height={446}
-                  loading="lazy"
-                />
-              </figure>
+              <Seiran496Feature />
             </SplitColumnsFirst>
             <SplitColumnsSecond>
               <Heading>青藍システム496</Heading>
