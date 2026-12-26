@@ -1,19 +1,24 @@
 @use '@/styles/mixin';
 
 .flexContainer {
-  @include mixin.sideBySide;
-
+  display: flex;
+  flex-direction: column;
   gap: var(--space-md);
+
+  @include mixin.laptopScreen {
+    flex-direction: row;
+    justify-content: space-between;
+  }
 }
 
 .first {
-  @include mixin.tabletScreen {
+  @include mixin.laptopScreen {
     flex: var(--first-flex);
   }
 }
 
 .second {
-  @include mixin.tabletScreen {
+  @include mixin.laptopScreen {
     flex: var(--second-flex);
   }
 }
