@@ -3,7 +3,7 @@ import styles from './Seiran496Feature.module.scss';
 
 export function Seiran496Feature() {
   return (
-    <div className={styles.wrapper}>
+    <div className={styles.root}>
       <Image
         className={styles.main}
         src="/images/screens/temple_member_registry.webp"

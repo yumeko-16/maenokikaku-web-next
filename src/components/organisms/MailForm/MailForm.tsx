@@ -84,7 +84,7 @@ export function MailForm() {
         </div>
       )}
 
-      <form className={styles.wrapper} onSubmit={handleSubmit}>
+      <form className={styles.root} onSubmit={handleSubmit}>
         <div className={styles.item}>
           <label className={styles.label} htmlFor="name">
             会社名／寺院名<span className={styles.required}>必須</span>

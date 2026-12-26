@@ -1,6 +1,6 @@
 @use '@/styles/mixin';
 
-.wrapper {
+.root {
   display: grid;
 
   @include mixin.smartphoneScreen {

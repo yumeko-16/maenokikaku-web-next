@@ -8,7 +8,7 @@ export function Seiran496Features() {
   const [tabIsActive, setTabIsActive] = useState(TABS[0].id);
 
   return (
-    <div className={styles.wrapper}>
+    <div className={styles.root}>
       <ul className={styles.tabs} data-tabs>
         {TABS.map((tab) => (
           <li
