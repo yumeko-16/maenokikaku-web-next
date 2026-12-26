@@ -19,13 +19,13 @@ import {
   ImageStackMain,
   ImageStackSub,
 } from '@/components/molecules/ImageStack/ImageStack';
+import { Seiran496Feature } from '@/components/molecules/Seiran496Feature/Seiran496Feature';
 import { Hero } from '@/components/organisms/Hero/Hero';
 import { Introduction } from '@/components/organisms/Introduction/Introduction';
 import { Problems } from '@/components/organisms/Problems/Problems';
-import { Seiran496Feature } from '@/components/Seiran496Feature/Seiran496Feature';
 import { Seiran496Points } from '@/components/organisms/Seiran496Points/Seiran496Points';
-import { ServiceCards } from '@/components/ServiceCards/ServiceCards';
-import { Steps } from '@/components/Steps/Steps';
+import { ServiceCards } from '@/components/organisms/ServiceCards/ServiceCards';
+import { Steps } from '@/components/organisms/Steps/Steps';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
 export default function Home() {
