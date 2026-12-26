@@ -4,7 +4,13 @@ import { Section } from '@/components/atoms/Section/Section';
 import { Container } from '@/components/atoms/Container/Container';
 import { Heading } from '@/components/atoms/Heading/Heading';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
+import {
+  SplitColumns,
+  SplitColumnsFirst,
+  SplitColumnsSecond,
+} from '@/components/molecules/SplitColumns/SplitColumns';
 import { Hero } from '@/components/organisms/Hero/Hero';
+import { ContactInfo } from '@/components/organisms/ContactInfo/ContactInfo';
 import { MailForm } from '@/components/organisms/MailForm/MailForm';
 
 export default function Contact() {
@@ -24,9 +30,17 @@ export default function Contact() {
 
       <Section>
         <Container>
-          <Heading>メールフォーム</Heading>
-          <Spacer size="sm" />
-          <MailForm />
+          <SplitColumns firstFlex={2} secondFlex={5}>
+            <SplitColumnsFirst>
+              <ContactInfo />
+            </SplitColumnsFirst>
+
+            <SplitColumnsSecond>
+              <Heading>メールフォーム</Heading>
+              <Spacer size="sm" />
+              <MailForm />
+            </SplitColumnsSecond>
+          </SplitColumns>
         </Container>
       </Section>
     </>
@@ -36,7 +50,7 @@ export default function Contact() {
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = 'お問い合わせ';
   const description =
-    '寺院管理ソフト「寺院エキスパートシステム」の導入やサポートに関するお問い合わせはこちら。檀家管理や塔婆印刷など、多彩な機能についてお気軽にご相談ください。';
+    '株式会社前野企画へのお問い合わせはこちら。寺院管理ソフト「青藍システム496」や寺務支援などのご相談を、お電話またはメールフォームで承っております。';
   const url = `${siteMeta.siteUrl}contact/`;
 
   return {
