@@ -12,6 +12,7 @@ import {
 } from '@/components/molecules/SplitColumns/SplitColumns';
 import { Hero } from '@/components/organisms/Hero/Hero';
 import { Introduction } from '@/components/organisms/Introduction/Introduction';
+import { CeoSignature } from '@/components/organisms/CeoSignature/CeoSignature';
 import { CompanyProfile } from '@/components/organisms/CompanyProfile/CompanyProfile';
 import { Access } from '@/components/organisms/Access/Access';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
@@ -67,15 +68,11 @@ export default function About() {
 
               <Spacer size="md" />
 
-              <Divider />
+              <Divider color="subLight" />
 
               <Spacer size="xs" />
 
-              <p>
-                株式会社前野企画　代表取締役社長
-                <br />
-                前野 太
-              </p>
+              <CeoSignature />
             </SplitColumnsSecond>
           </SplitColumns>
         </Container>
