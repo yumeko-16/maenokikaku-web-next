@@ -11,7 +11,7 @@ import {
   SplitColumnsSecond,
 } from '@/components/molecules/SplitColumns/SplitColumns';
 import { Hero } from '@/components/organisms/Hero/Hero';
-import { CeoMessage } from '@/components/organisms/CeoMessage/CeoMessage';
+import { Introduction } from '@/components/organisms/Introduction/Introduction';
 import { CompanyProfile } from '@/components/organisms/CompanyProfile/CompanyProfile';
 import { Access } from '@/components/organisms/Access/Access';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
@@ -44,7 +44,38 @@ export default function About() {
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
-              <CeoMessage />
+              <Introduction>
+                <p>
+                  当社は、寺院向けシステムの販売、導入指導、サポートを行っております。
+                </p>
+
+                <p>
+                  かつては株式会社エクシオテック（旧
+                  大東工業株式会社）の指定販売店として「寺院エキスパート」を取り扱っておりましたが、現在は株式会社フィンチジャパンが提供する「青藍システム496」（寺院エキスパートと高い互換性を持つ寺院向けシステム）を取り扱っております。
+                </p>
+
+                <p>
+                  IT業界を取り巻く環境は日々変化しています。
+                  <br />
+                  そんな中、当社はメーカーや販売店、ユーザーさまのご要望を反映し、改善を重ねてまいりました。
+                </p>
+
+                <p>
+                  今後も、ユーザーさまの信頼に応えられるサービス提供に努めてまいります。
+                </p>
+              </Introduction>
+
+              <Spacer size="md" />
+
+              <Divider />
+
+              <Spacer size="xs" />
+
+              <p>
+                株式会社前野企画　代表取締役社長
+                <br />
+                前野 太
+              </p>
             </SplitColumnsSecond>
           </SplitColumns>
         </Container>
