@@ -1,15 +1,21 @@
-.horizontal,
-.vertical {
+.root {
   margin-inline: auto;
-  background-color: var(--main);
   border: 0;
 }
 
-.horizontal {
+.root[data-orientation='horizontal'] {
   height: 1px;
 }
 
-.vertical {
+.root[data-orientation='vertical'] {
   width: 1px;
   min-height: 80px;
+}
+
+.root[data-color='main'] {
+  background-color: var(--main);
+}
+
+.root[data-color='subLight'] {
+  background-color: var(--sub-light);
 }
