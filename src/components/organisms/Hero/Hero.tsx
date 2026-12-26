@@ -13,7 +13,7 @@ type Props = {
 
 export function Hero({ heading, subHeading, page, hasEnglish = false }: Props) {
   return (
-    <section className={styles.wrapper}>
+    <section className={styles.root}>
       <Container large>
         <div className={styles.frame} data-page={page}>
           <div className={styles.frameContainer}>
