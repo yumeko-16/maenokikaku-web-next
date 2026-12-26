@@ -1,4 +1,4 @@
-import { Step } from '@/components/Step/Step';
+import { Step } from '@/components/molecules/Step/Step';
 import styles from './Steps.module.scss';
 
 export function Steps() {

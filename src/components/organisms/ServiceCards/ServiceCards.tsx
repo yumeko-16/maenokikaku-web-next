@@ -1,4 +1,4 @@
-import { ServiceCard } from '@/components/ServiceCard/ServiceCard';
+import { ServiceCard } from '@/components/molecules/ServiceCard/ServiceCard';
 import styles from './ServiceCards.module.scss';
 
 export function ServiceCards() {

@@ -5,6 +5,7 @@ import { Container } from '@/components/atoms/Container/Container';
 import { Heading } from '@/components/atoms/Heading/Heading';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
 import { Divider } from '@/components/atoms/Divider/Divider';
+import { Catch } from '@/components/atoms/Catch/Catch';
 import {
   SplitColumns,
   SplitColumnsFirst,
@@ -16,7 +17,6 @@ import { CeoSignature } from '@/components/organisms/CeoSignature/CeoSignature';
 import { CompanyProfile } from '@/components/organisms/CompanyProfile/CompanyProfile';
 import { Access } from '@/components/organisms/Access/Access';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
-import { Catch } from '@/components/Catch/Catch';
 
 export default function About() {
   return (
