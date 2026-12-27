@@ -10,6 +10,8 @@
   --sub: #6c6f7b;
   --sub-light: #dcdad2;
   --primary: #0079bf;
+  --color-success: #28a745;
+  --color-error: #dc3545;
 
   /* Font size */
   --body: clamp(1rem, 0.95rem + 0.2vw, 1.125rem); /* 16-18px */

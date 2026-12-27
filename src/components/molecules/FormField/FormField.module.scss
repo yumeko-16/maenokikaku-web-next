@@ -1,0 +1,38 @@
+@use '@/styles/mixin';
+
+.row {
+  display: grid;
+  gap: 12px;
+  padding-block: 24px;
+
+  @include mixin.tabletScreen {
+    grid-template-columns: 220px 1fr;
+    column-gap: 32px;
+    padding-block: 28px;
+  }
+}
+
+.label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: calc(var(--body) * 0.95);
+  font-weight: 500;
+
+  @include mixin.tabletScreen {
+    align-self: start;
+    justify-content: space-between;
+    padding-top: 14px;
+    font-size: calc(var(--body) * 0.85);
+  }
+}
+
+.field {
+  min-width: 0;
+}
+
+.errorMessage {
+  margin-top: 8px;
+  font-size: calc(var(--body) * 0.8);
+  color: #a5392f;
+}
