@@ -4,6 +4,7 @@ import { Section } from '@/components/atoms/Section/Section';
 import { Container } from '@/components/atoms/Container/Container';
 import { Heading } from '@/components/atoms/Heading/Heading';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
+import { Divider } from '@/components/atoms/Divider/Divider';
 import {
   SplitColumns,
   SplitColumnsFirst,
@@ -36,8 +37,9 @@ export default function Contact() {
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>
-              <Heading>メールフォーム</Heading>
-              <Spacer size="sm" />
+              <Heading size="small">メールフォーム</Heading>
+              <Spacer size="xs" />
+              <Divider />
               <MailForm />
             </SplitColumnsSecond>
           </SplitColumns>
