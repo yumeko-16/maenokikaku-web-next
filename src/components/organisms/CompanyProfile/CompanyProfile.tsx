@@ -1,9 +1,10 @@
+import { COMPANY_INFO } from '@/constants/companyInfo';
 import styles from './CompanyProfile.module.scss';
 
 export function CompanyProfile() {
   return (
     <dl>
-      {COMPANY_INFO.map(({ label, content }) => (
+      {COMPANY_PROFILE_FIELDS.map(({ label, content }) => (
         <div key={label} className={styles.group}>
           <dt className={styles.term}>{label}</dt>
           <dd className={styles.description}>{content}</dd>
@@ -26,22 +27,22 @@ export function CompanyProfile() {
   );
 }
 
-const COMPANY_INFO = [
+const COMPANY_PROFILE_FIELDS = [
   {
     label: '会社名',
-    content: '株式会社前野企画',
+    content: COMPANY_INFO.name,
   },
   {
     label: '代表者',
-    content: '代表取締役社長　前野 太',
+    content: `${COMPANY_INFO.representativeTitle}　${COMPANY_INFO.representativeName}`,
   },
   {
     label: '所在地',
     content: (
       <>
-        〒350-0405
+        {COMPANY_INFO.postalCode}
         <br />
-        埼玉県入間郡越生町津久根672-4
+        {COMPANY_INFO.address}
       </>
     ),
   },
@@ -52,25 +53,25 @@ const COMPANY_INFO = [
         <div className={styles.gridContainer}>
           <dt className={styles.contactTerm}>TEL</dt>
           <dd>
-            <a className={styles.link} href="tel:09026793570">
-              090-2679-3570
+            <a
+              className={styles.link}
+              href={`tel:${COMPANY_INFO.tel.replace(/-/g, '')}`}
+            >
+              {COMPANY_INFO.tel}
             </a>
           </dd>
         </div>
 
         <div className={styles.gridContainer}>
           <dt className={styles.contactTerm}>FAX</dt>
-          <dd>049-292-5186</dd>
+          <dd>{COMPANY_INFO.fax}</dd>
         </div>
 
         <div className={styles.gridContainer}>
           <dt className={styles.contactTerm}>MAIL</dt>
           <dd>
-            <a
-              className={styles.link}
-              href="mailto:maenokikaku@email.plala.or.jp"
-            >
-              maenokikaku@email.plala.or.jp
+            <a className={styles.link} href={`mailto:${COMPANY_INFO.email}`}>
+              {COMPANY_INFO.email}
             </a>
           </dd>
         </div>

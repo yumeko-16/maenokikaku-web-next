@@ -51,8 +51,7 @@ export default function Contact() {
 
 export async function generateMetadata(): Promise<Metadata> {
   const pageTitle = 'お問い合わせ';
-  const description =
-    '株式会社前野企画へのお問い合わせはこちら。寺院管理ソフト「青藍システム496」や寺務支援などのご相談を、お電話またはメールフォームで承っております。';
+  const description = `${siteMeta.siteTitle}へのお問い合わせはこちら。寺院管理ソフト「青藍システム496」や寺務支援などのご相談を、お電話またはメールフォームで承っております。`;
   const url = `${siteMeta.siteUrl}contact/`;
 
   return {

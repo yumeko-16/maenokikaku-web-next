@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
+import { COMPANY_INFO } from '@/constants/companyInfo';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -19,7 +20,7 @@ const adminMailText = (
   message: string,
 ) =>
   `
-前野企画サイトより新しいお問い合わせがあります。
+${COMPANY_INFO.name}サイトより新しいお問い合わせがあります。
 
 ----------------------------------------
 ■ 会社名／寺院名
@@ -43,7 +44,7 @@ const userMailText = (name: string, message: string) =>
   `
 ${name} 様
 
-このたびは前野企画サイトのお問い合わせフォームよりご連絡いただき、
+このたびは${COMPANY_INFO.name}サイトのお問い合わせフォームよりご連絡いただき、
 誠にありがとうございます。
 
 以下の内容で受け付けいたしました。
@@ -56,12 +57,12 @@ ${message}
 担当者より追ってご連絡いたします。
 今しばらくお待ちください。
 
-※担当者からのご連絡は「maenokikaku@email.plala.or.jp」から届きます。
+※担当者からのご連絡は「${COMPANY_INFO.email}」から届きます。
 　受信設定等で受け取れるようご確認ください。
 
 -----------------------------------
-前野企画株式会社
-mail: maenokikaku@email.plala.or.jp
+${COMPANY_INFO.name}
+mail: ${COMPANY_INFO.email}
 -----------------------------------
 `.trim();
 
@@ -79,7 +80,7 @@ export async function POST(req: Request) {
     }
 
     const fromEmail = 'info@maenokikaku.co.jp';
-    const mainAdminEmail = 'maenokikaku@email.plala.or.jp';
+    const mainAdminEmail = COMPANY_INFO.email;
     const bccAdminEmail = 'tomohiro.maeno.dev@gmail.com';
 
     // --- 管理者へ ---
@@ -87,7 +88,7 @@ export async function POST(req: Request) {
       from: fromEmail,
       to: mainAdminEmail,
       bcc: bccAdminEmail,
-      subject: '【株式会社前野企画】お問い合わせがありました',
+      subject: `【${COMPANY_INFO.name}】お問い合わせがありました`,
       text: adminMailText(name, email, tel, message),
     });
 
@@ -95,7 +96,7 @@ export async function POST(req: Request) {
     await resend.emails.send({
       from: fromEmail,
       to: email,
-      subject: '【株式会社前野企画】お問い合わせありがとうございます',
+      subject: `【${COMPANY_INFO.name}】お問い合わせありがとうございます`,
       text: userMailText(name, message),
     });
 
