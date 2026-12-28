@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { siteMeta } from '@/constants/siteMeta';
 import { Section } from '@/components/atoms/Section/Section';
 import { Container } from '@/components/atoms/Container/Container';
-import { Heading } from '@/components/atoms/Heading/Heading';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
 import { Catch } from '@/components/atoms/Catch/Catch';
 import {
@@ -14,7 +13,7 @@ import { TagList } from '@/components/molecules/TagList/TagList';
 import { Seiran496Feature } from '@/components/molecules/Seiran496Feature/Seiran496Feature';
 import { Hero } from '@/components/organisms/Hero/Hero';
 import { Introduction } from '@/components/organisms/Introduction/Introduction';
-import { Seiran496Features } from '@/components/organisms/Seiran496Features/Seiran496Features';
+import { Seiran496Funcs } from '@/components/organisms/Seiran496Funcs/Seiran496Funcs';
 import { ContactCta } from '@/components/organisms/ContactCta/ContactCta';
 
 export default function Expert() {
@@ -71,13 +70,7 @@ export default function Expert() {
         </Container>
       </Section>
 
-      <Section>
-        <Container>
-          <Heading>機能</Heading>
-          <Spacer size="sm" />
-          <Seiran496Features />
-        </Container>
-      </Section>
+      <Seiran496Funcs />
 
       <Section>
         <Container>
