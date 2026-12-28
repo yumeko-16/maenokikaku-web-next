@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { COMPANY_INFO } from '@/constants/companyInfo';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
 import { Lead } from '@/components/atoms/Lead/Lead';
 import styles from './ContactCta.module.scss';
@@ -25,10 +26,13 @@ export function ContactCta() {
       </div>
 
       <div className={styles.actions}>
-        <Link className={styles.link} href="tel:09026793570">
+        <Link
+          className={styles.link}
+          href={`tel:${COMPANY_INFO.tel.replace(/-/g, '')}`}
+        >
           <span className={styles.gridContainer}>
             <small className={styles.label}>お電話からのご相談はこちら</small>
-            <span className={styles.tel}>090-2679-3570</span>
+            <span className={styles.tel}>{COMPANY_INFO.tel}</span>
           </span>
         </Link>
 

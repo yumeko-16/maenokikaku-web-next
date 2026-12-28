@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { NAVIGATION } from '@/constants/navigation';
+import { COMPANY_INFO } from '@/constants/companyInfo';
 import { Container } from '@/components/atoms/Container/Container';
 import { Logo } from '@/components/atoms/Logo/Logo';
 import { Copyright } from '@/components/atoms/Copyright/Copyright';
@@ -15,9 +16,9 @@ export function Footer() {
               <Logo invertTextColor />
 
               <address className={styles.address}>
-                〒350-0405 埼玉県入間郡越生町津久根672-4
+                {COMPANY_INFO.postalCode} {COMPANY_INFO.address}
                 <br />
-                TEL 090-2679-3570 ／ FAX 049-292-5186
+                TEL {COMPANY_INFO.tel} ／ FAX {COMPANY_INFO.fax}
               </address>
             </div>
 

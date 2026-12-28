@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { COMPANY_INFO } from '@/constants/companyInfo';
 import styles from './ContactInfo.module.scss';
 
 export function ContactInfo() {
@@ -6,12 +7,15 @@ export function ContactInfo() {
     <div className={styles.wrapper}>
       <div className={styles.box}>
         <p className={styles.label}>お電話からのご相談はこちら</p>
-        <Link className={styles.tel} href="tel:09026793570">
-          090-2679-3570
+        <Link
+          className={styles.tel}
+          href={`tel:${COMPANY_INFO.tel.replace(/-/g, '')}`}
+        >
+          {COMPANY_INFO.tel}
         </Link>
         <p className={styles.fax}>
           <span className={styles.faxLabel}>FAX</span>
-          049-292-5186
+          {COMPANY_INFO.fax}
         </p>
       </div>
 
