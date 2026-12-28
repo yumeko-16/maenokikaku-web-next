@@ -1,0 +1,11 @@
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.list li {
+  padding: 4px 14px;
+  font-size: 0.82rem;
+  border: 1px solid var(--sub-light);
+}

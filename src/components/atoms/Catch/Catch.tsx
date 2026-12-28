@@ -1,13 +1,10 @@
+import type { ReactNode } from 'react';
 import styles from './Catch.module.scss';
 
-export function Catch() {
-  return (
-    <p className={styles.paragraph}>
-      ユーザーさまの
-      <br />
-      信頼に応えられる
-      <br />
-      サービスを。
-    </p>
-  );
+type Props = {
+  children: ReactNode;
+};
+
+export function Catch({ children }: Props) {
+  return <p className={styles.paragraph}>{children}</p>;
 }
