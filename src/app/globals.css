@@ -60,6 +60,7 @@
 body {
   display: flex;
   flex-direction: column;
+  overflow-x: hidden;
   font-family: var(--font-gothic);
   font-size: var(--body);
   -webkit-font-smoothing: antialiased;
