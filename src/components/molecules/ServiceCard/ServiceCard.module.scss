@@ -1,0 +1,113 @@
+@use '@/styles/mixin';
+
+.root {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  grid-template-columns: auto 1fr;
+  column-gap: 20px;
+  padding: 24px 20px;
+  overflow: hidden;
+  color: var(--color-white);
+  background-color: var(--main);
+  isolation: isolate;
+
+  @include mixin.tabletScreen {
+    grid-template-rows: 1fr auto;
+    grid-template-columns: 1fr;
+    min-height: 340px;
+    padding-top: 22px;
+    padding-bottom: 26px;
+  }
+
+  @include mixin.desktopScreen {
+    min-height: 400px;
+  }
+
+  @include mixin.hover {
+    .feature img {
+      transform: scale(1.07);
+    }
+
+    .overlay {
+      background: linear-gradient(
+        180deg,
+        rgb(31 39 71 / 55%) 0%,
+        rgb(31 39 71 / 70%) 45%,
+        rgb(16 20 40 / 95%) 100%
+      );
+    }
+  }
+}
+
+.feature {
+  position: absolute;
+  inset: 0;
+  z-index: -20;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1400ms ease-out;
+  }
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgb(16 20 40 / 35%) 0%,
+    rgb(16 20 40 / 55%) 45%,
+    rgb(16 20 40 / 92%) 100%
+  );
+  transition: background 600ms;
+}
+
+.number {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  display: none;
+  font-family: var(--font-en);
+  color: rgb(255 255 255 / 70%);
+
+  @include mixin.tabletScreen {
+    display: block;
+  }
+}
+
+.kanji {
+  font-family: var(--font-mincho);
+  font-size: calc(var(--body) * 2);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0.08em;
+  text-shadow: 0 2px 20px rgb(0 0 0 / 30%);
+  writing-mode: vertical-rl;
+
+  @include mixin.tabletScreen {
+    justify-self: start;
+    font-size: calc(var(--body) * 2.55);
+  }
+}
+
+.heading {
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  font-family: var(--font-mincho);
+  font-size: calc(var(--body) * 1.05);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  border-block-end: 1px solid
+    color-mix(in srgb, var(--color-white) 16%, transparent);
+}
+
+.description {
+  font-size: calc(var(--body) * 0.8);
+  line-height: 1.9;
+  color: color-mix(in srgb, var(--color-white) 82%, transparent);
+}

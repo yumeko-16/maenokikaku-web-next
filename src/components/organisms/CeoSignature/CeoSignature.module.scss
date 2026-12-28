@@ -1,0 +1,20 @@
+.root {
+  display: grid;
+  gap: 4px;
+}
+
+.role {
+  font-family: var(--font-gothic);
+  font-size: calc(var(--body) * 0.75);
+  line-height: 2;
+  color: var(--sub);
+}
+
+.name {
+  font-family: var(--font-mincho);
+  font-size: calc(var(--body) * 1.45);
+  font-weight: 500;
+  line-height: 2.3;
+  color: var(--black);
+  letter-spacing: 0.3em;
+}

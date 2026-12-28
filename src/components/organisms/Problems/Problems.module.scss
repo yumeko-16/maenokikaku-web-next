@@ -1,0 +1,29 @@
+@use '@/styles/mixin';
+
+.item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: baseline;
+  padding: 22px 0 24px;
+  border-bottom: 1px solid var(--sub-light);
+
+  @include mixin.laptopScreen {
+    gap: 30px;
+  }
+}
+
+.num {
+  font-family: var(--font-en);
+  font-size: calc(var(--body) * 2);
+  color: var(--accent);
+
+  @include mixin.laptopScreen {
+    font-size: calc(var(--body) * 2.15);
+  }
+}
+
+.text {
+  font-family: var(--font-mincho);
+  line-height: 1.9;
+}

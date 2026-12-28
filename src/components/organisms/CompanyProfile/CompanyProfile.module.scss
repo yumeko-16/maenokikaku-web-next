@@ -1,0 +1,70 @@
+@use '@/styles/mixin';
+
+.group {
+  display: grid;
+  row-gap: 8px;
+  padding-block: 22px;
+  font-size: calc(var(--body) * 0.875);
+  line-height: 2;
+  border-bottom: 1px solid var(--sub-light);
+
+  @include mixin.tabletScreen {
+    grid-template-columns: 240px 1fr;
+    padding-block: 30px;
+  }
+}
+
+.term {
+  font-family: var(--font-mincho);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+.description {
+  letter-spacing: 0.06em;
+}
+
+.list {
+  display: grid;
+  gap: 8px 32px;
+
+  @include mixin.tabletScreen {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.item {
+  position: relative;
+  padding-inline-start: 22px;
+
+  &::before {
+    position: absolute;
+    inset-inline-start: 0;
+    top: 1em;
+    width: 12px;
+    height: 1px;
+    content: '';
+    background-color: var(--main);
+  }
+}
+
+.contacts {
+  display: grid;
+  row-gap: 4px;
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+}
+
+.contactTerm {
+  font-family: var(--font-en);
+  font-weight: 600;
+  color: var(--sub);
+  letter-spacing: 0.1em;
+}
+
+.link {
+  border-bottom: 1px solid var(--sub-light);
+}
