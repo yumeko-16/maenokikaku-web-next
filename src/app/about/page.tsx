@@ -41,7 +41,13 @@ export default function About() {
 
               <Spacer size="md" />
 
-              <Catch />
+              <Catch>
+                ユーザーさまの
+                <br />
+                信頼に応えられる
+                <br />
+                サービスを。
+              </Catch>
             </SplitColumnsFirst>
 
             <SplitColumnsSecond>

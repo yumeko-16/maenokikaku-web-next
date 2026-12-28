@@ -21,6 +21,12 @@
     background: url('/images/seigaiha-dark.svg') repeat;
     opacity: 0.5;
   }
+
+  &[data-variant='single'] {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1 / 1;
+  }
 }
 
 .main,
@@ -41,4 +47,11 @@
   right: 7%;
   bottom: 10%;
   width: 36%;
+}
+
+.single {
+  position: relative;
+  width: 62%;
+  background: var(--white);
+  box-shadow: 0 30px 60px -20px rgb(0 0 0 / 60%);
 }
