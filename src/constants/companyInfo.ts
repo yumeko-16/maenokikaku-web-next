@@ -1,7 +1,7 @@
 export const COMPANY_INFO = {
   name: '株式会社前野企画',
   nameEn: 'MAENO KIKAKU',
-  representativeTitle: '代表取締役社長',
+  representativeTitle: '代表取締役',
   representativeName: '前野 太',
   postalCode: '〒350-0405',
   address: '埼玉県入間郡越生町津久根672-4',
