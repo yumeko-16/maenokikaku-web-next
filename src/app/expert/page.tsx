@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { siteMeta } from '@/constants/siteMeta';
 import { Section } from '@/components/atoms/Section/Section';
 import { Container } from '@/components/atoms/Container/Container';
+import { Heading } from '@/components/atoms/Heading/Heading';
 import { Spacer } from '@/components/atoms/Spacer/Spacer';
-import { Catch } from '@/components/atoms/Catch/Catch';
 import {
   SplitColumns,
   SplitColumnsFirst,
@@ -29,11 +29,13 @@ export default function Expert() {
         <Container>
           <SplitColumns>
             <SplitColumnsFirst>
-              <Catch>
-                檀家管理から棚経管理まで、
-                <br />
-                寺務をひとつのシステムで。
-              </Catch>
+              <Heading>
+                檀家管理から
+                <wbr />
+                棚経管理まで、寺務をひとつの
+                <wbr />
+                システムで。
+              </Heading>
 
               <Spacer size="sm" />
 
